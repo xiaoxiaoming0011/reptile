@@ -1,0 +1,1491 @@
+{
+  "uiInfo": {
+    "styleType": "displayNewRating"
+  },
+  "synckey": 0,
+  "books": [
+    {
+      "bookInfo": {
+        "bookId": "33638775",
+        "title": "苏东坡新传",
+        "author": "李一冰",
+        "cover": "https://cdn.weread.qq.com/weread/cover/2/yuewen_33638775/t6_yuewen_336387751685962456.jpg",
+        "version": 1326234724,
+        "format": "epub",
+        "type": 0,
+        "price": 100.8,
+        "originalPrice": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payingStatus": 2,
+        "payType": 1048577,
+        "intro": "苏东坡，天赋异禀的大文豪，无可救药的乐天派……他的标签很多，却难以被标签定义。居高处为翰林学士，落低谷为狱中囚犯，一生波澜曲折都在诗里见。本书即以东坡诗词为主线，兼及东坡文集、后人笔记等百余种资料，以坚实的考订和热情的笔触，呈现出一个立体的东坡形象。全新增订版特别收录《寻找李一冰》和《缥缈孤鸿影──父亲与〈苏东坡新传〉》，追寻谜样作者和出版缘由，附录《苏轼及宋朝大事年表》。",
+        "centPrice": 10080,
+        "finished": 1,
+        "maxFreeChapter": 5,
+        "maxFreeInfo": {
+          "maxFreeChapterIdx": 5,
+          "maxFreeChapterUid": 149,
+          "maxFreeChapterRatio": 15
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": 9555120,
+        "publishTime": "2020-05-01 00:00:00",
+        "category": "历史-中国古代",
+        "categories": [
+          {
+            "categoryId": 200000,
+            "subCategoryId": 200007,
+            "categoryType": 0,
+            "title": "历史-中国古代"
+          },
+          {
+            "categoryId": 500000,
+            "subCategoryId": 500005,
+            "categoryType": 0,
+            "title": "人物传记-历史人物"
+          }
+        ],
+        "hasLecture": 0,
+        "lPushName": "余秋雨高度评价的传记经典，豆瓣评分9.7",
+        "lastChapterIdx": 21,
+        "paperBook": {
+          "skuId": ""
+        },
+        "copyrightChapterUids": [
+          146
+        ],
+        "blockSaveImg": 0,
+        "language": "zh-CN",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "webBookControl": 0,
+        "selfProduceIncentive": false,
+        "isAutoDownload": 1,
+        "newRating": 930,
+        "newRatingCount": 5752,
+        "newRatingDetail": {
+          "good": 5435,
+          "fair": 226,
+          "poor": 91,
+          "recent": 89,
+          "title": "神作"
+        }
+      },
+      "searchIdx": 21,
+      "type": 0,
+      "readingCount": 1368
+    },
+    {
+      "bookInfo": {
+        "bookId": "3300060259",
+        "title": "大医 (全集）破晓篇+日出篇",
+        "author": "马伯庸",
+        "cover": "https://cdn.weread.qq.com/weread/cover/65/cpplatform_nvqv2wmzd1ysyegdtzplqv/t6_cpplatform_nvqv2wmzd1ysyegdtzplqv1685498045.jpg",
+        "version": 991912331,
+        "format": "epub",
+        "type": 0,
+        "price": 160,
+        "originalPrice": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payingStatus": 2,
+        "payType": 1048577,
+        "intro": "第十三届“骏马奖”获奖长篇小说，本书为全集，包含《大医·破晓篇》《大医·日出篇》两本。\n本书有声剧已上线，点上方“听”-“真人有声版”可收听。\n挽亡图存、强国保种，这是医者在清末变局中的一声呐喊。\n大医若史，以济世之仁心，见证大时代的百年波澜。\n一个在日俄战争中死里逃生的东北少年、一个在伦敦公使馆里跑腿的广东少年、一个不肯安享富贵的上海少女——这三个出身、性格、际遇各不相同的年轻人，在一九一〇年这一个关键节点，同时踏入了中国红十字会总医院，开始了他们纠葛一生的医海生涯。\n《大医·破晓篇》的故事，主要集中在1904至1911年的上海、关东、皖北和英国伦敦；《大医·日出篇》的故事，是从北洋军阀时代一直延展到抗日战争乃至解放战争。通过一群卷入20世纪上半叶动乱时局的医生，通过这些医务工作者的视角和主体性介入，去充满激情地回望近代中国最苦难、最艰辛的“大历史”，书写中国人民波澜壮阔而又震撼人心的抗争史",
+        "centPrice": 16000,
+        "finished": 1,
+        "maxFreeChapter": 8,
+        "maxFreeInfo": {
+          "maxFreeChapterIdx": 8,
+          "maxFreeChapterUid": 8,
+          "maxFreeChapterRatio": 86
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": 16796673,
+        "publishTime": "2023-06-01 00:00:00",
+        "category": "历史-历史小说",
+        "categories": [
+          {
+            "categoryId": 200000,
+            "subCategoryId": 200004,
+            "categoryType": 0,
+            "title": "历史-历史小说"
+          }
+        ],
+        "authorVids": "282476580",
+        "hasLecture": 1,
+        "lastChapterIdx": 42,
+        "paperBook": {
+          "skuId": ""
+        },
+        "copyrightChapterUids": [
+          2,
+          4,
+          23
+        ],
+        "blockSaveImg": 0,
+        "language": "zh-CN",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "webBookControl": 0,
+        "selfProduceIncentive": false,
+        "isAutoDownload": 1,
+        "newRating": 917,
+        "newRatingCount": 6886,
+        "newRatingDetail": {
+          "good": 6656,
+          "fair": 179,
+          "poor": 51,
+          "recent": 225,
+          "title": "神作"
+        }
+      },
+      "searchIdx": 22,
+      "type": 0,
+      "readingCount": 1338
+    },
+    {
+      "bookInfo": {
+        "bookId": "635800",
+        "title": "人类简史：从动物到上帝",
+        "author": "尤瓦尔·赫拉利",
+        "translator": "林俊宏",
+        "cover": "https://cdn.weread.qq.com/weread/cover/36/YueWen_635800/t6_YueWen_635800.jpg",
+        "version": 2120184625,
+        "format": "epub",
+        "type": 0,
+        "price": 26.99,
+        "originalPrice": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payingStatus": 2,
+        "payType": 1048577,
+        "intro": "引发23个国家版权大战，一部轰动全球的著作！奥巴马、比尔盖茨、扎克伯格等人力荐！由本书改编成的人类简史课程，成为全球诸多知名大学最受欢迎的课程！十万年前，地球上至少有六种不同的人但今日，世界舞台为什么只剩下了我们自己？从只能啃食虎狼吃剩的残骨的猿人，到跃居食物链顶端的智人，从雪维洞穴壁上的原始人手印，到阿姆斯壮踩上月球的脚印，从认知革命、农业革命，到科学革命、生物科技革命，我们如何登上世界舞台成为万物之灵的？从公元前1776年的《汉摩拉比法典》，到1776年的美国独立宣言，从帝国主义、资本主义，到自由主义、消费主义，从兽欲，到物欲，从兽性、人性，到神性，我们了解自己吗？我们过得更快乐吗？我们究竟希望自己得到什么、变成什么？希伯来大学历史系教授，青年怪才尤瓦尔赫拉利，从十万年前有生命迹象，写到21世纪资本、科技交织的人类发展史。不到五百页，就能让你厘清人类历史重大脉络，这是仅有的一部！",
+        "centPrice": 2699,
+        "finished": 1,
+        "maxFreeChapter": 10,
+        "maxFreeInfo": {
+          "maxFreeChapterIdx": 10,
+          "maxFreeChapterUid": 40,
+          "maxFreeChapterRatio": 25
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": 4525313,
+        "publishTime": "2014-11-26 00:00:00",
+        "category": "历史-世界史",
+        "categories": [
+          {
+            "categoryId": 200000,
+            "subCategoryId": 200006,
+            "categoryType": 0,
+            "title": "历史-世界史"
+          }
+        ],
+        "hasLecture": 1,
+        "lastChapterIdx": 31,
+        "paperBook": {
+          "skuId": ""
+        },
+        "copyrightChapterUids": [
+          32
+        ],
+        "blockSaveImg": 0,
+        "language": "zh-CN",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "webBookControl": 0,
+        "selfProduceIncentive": false,
+        "isAutoDownload": 1,
+        "newRating": 890,
+        "newRatingCount": 28435,
+        "newRatingDetail": {
+          "good": 25437,
+          "fair": 2848,
+          "poor": 150,
+          "recent": 99,
+          "title": "好评如潮"
+        }
+      },
+      "searchIdx": 23,
+      "type": 0,
+      "readingCount": 1143
+    },
+    {
+      "bookInfo": {
+        "bookId": "548403",
+        "title": "张居正(全4册)（茅盾文学奖获奖作品）",
+        "author": "熊召政",
+        "cover": "https://cdn.weread.qq.com/weread/cover/90/yuewen_548403/t6_yuewen_5484031715150414.jpg",
+        "version": 220776373,
+        "format": "epub",
+        "type": 0,
+        "price": 43.72,
+        "originalPrice": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payingStatus": 2,
+        "payType": 1048577,
+        "intro": "中国千古第一奇相大传，全票获得第六届茅盾文学奖、首届姚雪垠长篇历史小说奖、中宣部五个一工程奖，被誉为中国新时期长篇小说的里程碑！已被改编成电视剧《万历首辅张居正》，由唐国强、梅婷、冯远征、智一桐、巫刚等一众老戏骨主演。张居正是一位个性不凡的改革家，是彪炳史册的传奇人物。他登上首辅之位后，理政十年：整顿吏治，刷新颓风；整治教育，延揽济世之才；革新税赋，梳理财政。拯朱明王朝将倾之厦，使万历时期成为大明王朝*为富庶的时代。 在风云际会之中，张居正思想深邃，刚毅深沉，多谋善断，声势显赫，无与伦比。然而，他一朝大权在握，却又独断专行，偏信阿谀奉承，引得附势者趋之若骛。权势欲促使他步入人生高峰，也引发身后祸起萧墙。隆葬归天之际，即是遭人非议之时，结果家产尽抄，爵封皆夺，祸连八旬老母，罪及子孙。作为一名政治家，张居正是中国历史上卓有成效的人；可是作为一个人，他却是一个失败者。“生前显耀，死后悲凉”是对他一生*好的概括。他生前死后毁誉之悬殊，除个人原因之外，也可见政治险恶、世态炎凉。而且，张居正的命运也客观揭示了悲剧产生的历史背景与人物的性格缺陷，为今天的读者反思提供了形象的文学读本。",
+        "centPrice": 4372,
+        "finished": 1,
+        "maxFreeChapter": 14,
+        "maxFreeInfo": {
+          "maxFreeChapterIdx": 14,
+          "maxFreeChapterUid": 14,
+          "maxFreeChapterRatio": 66
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": 6701554,
+        "publishTime": "2013-05-01 00:00:00",
+        "category": "历史-历史小说",
+        "categories": [
+          {
+            "categoryId": 200000,
+            "subCategoryId": 200004,
+            "categoryType": 0,
+            "title": "历史-历史小说"
+          }
+        ],
+        "hasLecture": 1,
+        "lastChapterIdx": 135,
+        "paperBook": {
+          "skuId": "11243337"
+        },
+        "copyrightChapterUids": [
+          136
+        ],
+        "blockSaveImg": 0,
+        "language": "zh",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "webBookControl": 0,
+        "selfProduceIncentive": false,
+        "isAutoDownload": 1,
+        "newRating": 852,
+        "newRatingCount": 10817,
+        "newRatingDetail": {
+          "good": 9284,
+          "fair": 1258,
+          "poor": 275,
+          "recent": 97,
+          "title": "好评如潮"
+        }
+      },
+      "searchIdx": 24,
+      "type": 0,
+      "readingCount": 1121
+    },
+    {
+      "bookInfo": {
+        "bookId": "3300082865",
+        "title": "两汉风云（套装共3册）",
+        "author": "渤海小吏",
+        "cover": "https://cdn.weread.qq.com/weread/cover/30/cpplatform_savcknpz7p18s9alzzmudb/t6_cpplatform_savcknpz7p18s9alzzmudb1724841995.jpg",
+        "version": 511397335,
+        "format": "epub",
+        "type": 0,
+        "price": 75.99,
+        "originalPrice": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payingStatus": 2,
+        "payType": 1048577,
+        "intro": "以24场战役，讲述两汉四百年的风云变幻！\n以24场交锋，揭露沙场之上庙堂之中那些被历史迷雾掩盖的真相！\n有明显优势的刘邦为何会被围困在白登山？\n汉武帝时代，汉军骑兵横扫匈奴的法宝是什么？\n为何汉武帝亲手选中的霍光，敢冒险废掉皇帝？\n为何上台前受万民拥护的王莽，上台后却遭万民唾弃？\n昆阳之战的真的有陨石帮刘秀杀敌吗？\n为何年轻时诛灭权臣的汉桓帝，却纵容宦官掌权？",
+        "centPrice": 7599,
+        "finished": 1,
+        "maxFreeChapter": 7,
+        "maxFreeInfo": {
+          "maxFreeChapterIdx": 7,
+          "maxFreeChapterUid": 38,
+          "maxFreeChapterRatio": 35
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": 7118399,
+        "publishTime": "2023-01-01 00:00:00",
+        "category": "历史-中国古代",
+        "categories": [
+          {
+            "categoryId": 200000,
+            "subCategoryId": 200007,
+            "categoryType": 0,
+            "title": "历史-中国古代"
+          }
+        ],
+        "hasLecture": 0,
+        "lastChapterIdx": 32,
+        "paperBook": {
+          "skuId": ""
+        },
+        "copyrightChapterUids": [
+          33,
+          35,
+          46,
+          57
+        ],
+        "blockSaveImg": 0,
+        "language": "zh-wr",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "webBookControl": 0,
+        "selfProduceIncentive": false,
+        "isAutoDownload": 1,
+        "newRating": 876,
+        "newRatingCount": 2607,
+        "newRatingDetail": {
+          "good": 2389,
+          "fair": 163,
+          "poor": 55,
+          "recent": 86,
+          "title": "好评如潮"
+        }
+      },
+      "searchIdx": 25,
+      "type": 0,
+      "readingCount": 1103
+    },
+    {
+      "bookInfo": {
+        "bookId": "3300114491",
+        "title": "两晋悲歌（全三册）",
+        "author": "渤海小吏",
+        "cover": "https://cdn.weread.qq.com/weread/cover/24/cpplatform_gmvubypjrnuuteni2iwwth/t6_cpplatform_gmvubypjrnuuteni2iwwth1725876302.jpg",
+        "version": 1765212093,
+        "format": "epub",
+        "type": 0,
+        "price": 109,
+        "originalPrice": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payingStatus": 2,
+        "payType": 1048577,
+        "intro": "本书通过17场大战，讲述了两晋十六国这段最为纷乱又孕育生机一百多年的历史。兵燹之祸下士人和底层百姓的狼奔豕突，这种无法逃脱的普遍性悲剧让这个时代处处奏起悲歌；司马家族的混战与算计，道德被践踏，兵源被摧毁，乱世吞噬着每一个人的灵魂与肉体；世家大族的兴盛与衰落，琅邪王氏、颍川庾氏、陈郡谢氏等，他们与皇权的互动是这个时代最为绚烂的篇章之一；少数民族的纷纷崛起，他们的首领如刘渊、石勒、苻坚、慕容垂、拓跋珪等筚路蓝缕，书写了一幕幕波澜壮阔的历史。两晋时期的底色虽然是凛冬乱世，但在民族与文化大融合的加持下，这个时代为大唐盛世的到来埋下了即将萌芽的种子，历史以它独特的方式蜿蜒前行，黑暗而明亮！",
+        "centPrice": 10900,
+        "finished": 1,
+        "maxFreeChapter": 14,
+        "maxFreeInfo": {
+          "maxFreeChapterIdx": 14,
+          "maxFreeChapterUid": 117,
+          "maxFreeChapterRatio": 5
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": 20540,
+        "publishTime": "2023-09-01 00:00:00",
+        "category": "历史-历史小说",
+        "categories": [
+          {
+            "categoryId": 200000,
+            "subCategoryId": 200004,
+            "categoryType": 0,
+            "title": "历史-历史小说"
+          }
+        ],
+        "hasLecture": 0,
+        "lastChapterIdx": 111,
+        "paperBook": {
+          "skuId": ""
+        },
+        "copyrightChapterUids": [
+          2,
+          4,
+          50,
+          80
+        ],
+        "blockSaveImg": 0,
+        "language": "zh-wr",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "webBookControl": 0,
+        "selfProduceIncentive": false,
+        "isAutoDownload": 1,
+        "newRating": 841,
+        "newRatingCount": 1736,
+        "newRatingDetail": {
+          "good": 1501,
+          "fair": 168,
+          "poor": 67,
+          "recent": 64,
+          "title": "脍炙人口"
+        }
+      },
+      "searchIdx": 26,
+      "type": 0,
+      "readingCount": 1069
+    },
+    {
+      "bookInfo": {
+        "bookId": "34367263",
+        "title": "两京十五日（全集）",
+        "author": "马伯庸",
+        "cover": "https://cdn.weread.qq.com/weread/cover/92/YueWen_34367263/t6_YueWen_34367263.jpg",
+        "version": 1868248737,
+        "format": "epub",
+        "type": 0,
+        "price": 49,
+        "originalPrice": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payingStatus": 2,
+        "payType": 1048577,
+        "intro": "马伯庸全新长篇历史小说。四个痴人、十五天、两千两百余里路的心灵之旅。千里长河，星夜奔驰，四面楚歌，命悬一线。太子这一场沿着大运河的极速奔跑，跑出了皇权与民意的博弈，跑出了宫闱与官场的心机搏杀，跑出了纠葛数十年的复杂恩怨，也跑出了从崇高到卑贱的幽微人心。这是一个小捕快、一个女医生、一个芝麻官和一个当朝太子的心灵之旅，一幅描绘明代大运河沿岸风情的鲜活画卷。",
+        "centPrice": 4900,
+        "finished": 1,
+        "maxFreeChapter": 7,
+        "maxFreeInfo": {
+          "maxFreeChapterIdx": 7,
+          "maxFreeChapterUid": 41,
+          "maxFreeChapterRatio": 82
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": 16796673,
+        "publishTime": "2020-07-01 00:00:00",
+        "category": "历史-历史小说",
+        "categories": [
+          {
+            "categoryId": 200000,
+            "subCategoryId": 200004,
+            "categoryType": 0,
+            "title": "历史-历史小说"
+          },
+          {
+            "categoryId": 100000,
+            "subCategoryId": 100012,
+            "categoryType": 0,
+            "title": "精品小说-影视原著"
+          }
+        ],
+        "authorVids": "282476580",
+        "hasLecture": 0,
+        "lastChapterIdx": 35,
+        "paperBook": {
+          "skuId": "12685523"
+        },
+        "copyrightChapterUids": [
+          36
+        ],
+        "blockSaveImg": 0,
+        "language": "zh-CN",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "webBookControl": 0,
+        "selfProduceIncentive": false,
+        "isAutoDownload": 1,
+        "newRating": 775,
+        "newRatingCount": 11596,
+        "newRatingDetail": {
+          "good": 8915,
+          "fair": 2433,
+          "poor": 248,
+          "recent": 161,
+          "title": "值得一读"
+        }
+      },
+      "searchIdx": 27,
+      "type": 0,
+      "readingCount": 1009
+    },
+    {
+      "bookInfo": {
+        "bookId": "23523072",
+        "title": "中国历代政治得失",
+        "author": "钱穆",
+        "cover": "https://cdn.weread.qq.com/weread/cover/54/yuewen_23523072/t6_yuewen_235230721689681600.jpg",
+        "version": 196876307,
+        "format": "epub",
+        "type": 0,
+        "price": 38.99,
+        "originalPrice": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payingStatus": 1,
+        "payType": 4097,
+        "intro": "《中国历代政治得失》是钱穆先生的专题演讲合集，分别就中国汉、唐、宋、明、清五代种种政治制度作了提要钩玄的概观与比照，叙述因革演变，指陈利害得失。",
+        "centPrice": 3899,
+        "finished": 1,
+        "maxFreeChapter": 3,
+        "maxFreeInfo": {
+          "maxFreeChapterIdx": 3,
+          "maxFreeChapterUid": 52,
+          "maxFreeChapterRatio": 100
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": 6871225,
+        "publishTime": "2012-02-01 00:00:00",
+        "category": "政治军事-政治",
+        "categories": [
+          {
+            "categoryId": 1200000,
+            "subCategoryId": 1200002,
+            "categoryType": 0,
+            "title": "政治军事-政治"
+          },
+          {
+            "categoryId": 200000,
+            "subCategoryId": 200007,
+            "categoryType": 0,
+            "title": "历史-中国古代"
+          }
+        ],
+        "hasLecture": 0,
+        "lastChapterIdx": 37,
+        "paperBook": {
+          "skuId": ""
+        },
+        "copyrightChapterUids": [
+          2
+        ],
+        "blockSaveImg": 0,
+        "language": "zh",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "webBookControl": 0,
+        "selfProduceIncentive": false,
+        "isAutoDownload": 1,
+        "newRating": 875,
+        "newRatingCount": 9394,
+        "newRatingDetail": {
+          "good": 8354,
+          "fair": 835,
+          "poor": 205,
+          "recent": 187,
+          "title": "好评如潮"
+        }
+      },
+      "searchIdx": 28,
+      "type": 0,
+      "readingCount": 984
+    },
+    {
+      "bookInfo": {
+        "bookId": "718151",
+        "title": "南京大屠杀",
+        "author": "张纯如",
+        "translator": "谭春霞,焦国林",
+        "cover": "https://cdn.weread.qq.com/weread/cover/83/YueWen_718151/t6_YueWen_718151.jpg",
+        "version": 2009966153,
+        "format": "epub",
+        "type": 0,
+        "price": 29.4,
+        "originalPrice": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payingStatus": 2,
+        "payType": 1048577,
+        "intro": "1937年12月，日军攻入中国古都南京。几周之内，30多万中国平民和士兵遭到有计划地强暴、折磨和屠杀——死亡人数超过广岛和长崎原子弹爆炸遇难人数的总和。 张纯如不仅在书中详述了日军疯狂暴行的细节，而且分析了在军国主义文化背景下成长起来的日本士兵对人类生命的漠视。张纯如对南京大屠杀的幸存者进行了大量采访，并首次发掘了许多重要文献。全书先是从日本士兵、军官为什么完全脱离了人类基本的行为规范，日本学校和教科书从心理层面向学生灌输对中国人民的仇恨和蔑视，以及高度军事化的教育体制等多个方面阐述了南京大屠杀发生的根源性原因。",
+        "centPrice": 2940,
+        "finished": 1,
+        "maxFreeChapter": 11,
+        "maxFreeInfo": {
+          "maxFreeChapterIdx": 11,
+          "maxFreeChapterUid": 37,
+          "maxFreeChapterRatio": 5
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": 4525313,
+        "publishTime": "2013-01-01 00:00:00",
+        "category": "历史-中国近现代",
+        "categories": [
+          {
+            "categoryId": 200000,
+            "subCategoryId": 200009,
+            "categoryType": 0,
+            "title": "历史-中国近现代"
+          }
+        ],
+        "hasLecture": 0,
+        "lPushName": "一部令国人流泪的书",
+        "lastChapterIdx": 25,
+        "paperBook": {
+          "skuId": "11735751"
+        },
+        "copyrightChapterUids": [
+          28
+        ],
+        "blockSaveImg": 0,
+        "language": "zh-CN",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "webBookControl": 0,
+        "selfProduceIncentive": false,
+        "isAutoDownload": 1,
+        "newRating": 968,
+        "newRatingCount": 48686,
+        "newRatingDetail": {
+          "good": 47700,
+          "fair": 815,
+          "poor": 171,
+          "recent": 351,
+          "title": "神作"
+        }
+      },
+      "searchIdx": 29,
+      "type": 0,
+      "readingCount": 910
+    },
+    {
+      "bookInfo": {
+        "bookId": "26631437",
+        "title": "资治通鉴·横排版（胡三省注）294卷全",
+        "author": "司馬光 胡三省 鄒寰宇",
+        "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/437/26631437/t6_26631437.jpg",
+        "version": 2123092176,
+        "format": "epub",
+        "type": 0,
+        "price": 99,
+        "originalPrice": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payingStatus": 1,
+        "payType": 4097,
+        "intro": "本版為胡三省注資治通鑑，二百九十四冊全。\n胡公之注通鑑，其如三家注史記、顏注之漢書、裴注之三國，皆「一遵軌轍，閉絕歧路」。\n為歷來研究通鑑最權威、最詳盡的參考資料。為通鑑學之必讀。\n本書制書標準如下：\n①追求完美的閱讀體驗，原文及註差異化顯示。\n②精校。用字力求準確，拒絕亂碼、錯字；拒絕內容的脫、衍、誤、倒。\n③推動古籍電子化，做專業的通鑑電子版本。",
+        "centPrice": 9900,
+        "finished": 1,
+        "maxFreeChapter": 34,
+        "maxFreeInfo": {
+          "maxFreeChapterIdx": 34,
+          "maxFreeChapterUid": 34,
+          "maxFreeChapterRatio": 69
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": -2112055,
+        "publishTime": "2018-05-18 00:00:00",
+        "category": "历史-历史典籍",
+        "categories": [
+          {
+            "categoryId": 200000,
+            "subCategoryId": 200002,
+            "categoryType": 0,
+            "title": "历史-历史典籍"
+          }
+        ],
+        "hasLecture": 0,
+        "lastChapterIdx": 302,
+        "paperBook": {
+          "skuId": ""
+        },
+        "otherType": [
+          {
+            "type": "epub",
+            "showType": false,
+            "cht2sShowType": true,
+            "cht2sStatus": "traditional",
+            "translateDone": true
+          }
+        ],
+        "copyrightChapterUids": [
+          2
+        ],
+        "blockSaveImg": 0,
+        "language": "zh",
+        "isTraditionalChinese": true,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "webBookControl": 0,
+        "selfProduceIncentive": false,
+        "isAutoDownload": 1,
+        "newRating": 909,
+        "newRatingCount": 649,
+        "newRatingDetail": {
+          "good": 592,
+          "fair": 35,
+          "poor": 22,
+          "recent": 13,
+          "title": "神作"
+        }
+      },
+      "searchIdx": 30,
+      "type": 0,
+      "readingCount": 859
+    },
+    {
+      "bookInfo": {
+        "bookId": "23562650",
+        "title": "大唐兴亡三百年（全集）",
+        "author": "王觉仁",
+        "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/650/23562650/t6_23562650.jpg",
+        "version": 2002206324,
+        "format": "epub",
+        "type": 0,
+        "price": 389,
+        "originalPrice": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payingStatus": 2,
+        "payType": 1048577,
+        "intro": "畅销书《血腥的盛唐》全新改版！读一页就上瘾！比《唐书》有趣，比《资治通鉴》通俗，比《隋唐演义》靠谱，一部令人上瘾的300年大唐全史。知名读书节目《罗辑思维》推荐书目！了解唐朝历史，读这套就够了！《血腥的盛唐》《王阳明心学》畅销历史作家王觉仁唐史经典之作，中国断代史畅销读本！ 翻开本书，领略让你全程上瘾的300年大唐全史。",
+        "centPrice": 38900,
+        "finished": 1,
+        "maxFreeChapter": 9,
+        "maxFreeInfo": {
+          "maxFreeChapterIdx": 9,
+          "maxFreeChapterUid": 70,
+          "maxFreeChapterRatio": 90
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": 14792401,
+        "publishTime": "2018-10-01 00:00:00",
+        "category": "历史-中国古代",
+        "categories": [
+          {
+            "categoryId": 200000,
+            "subCategoryId": 200007,
+            "categoryType": 0,
+            "title": "历史-中国古代"
+          }
+        ],
+        "hasLecture": 1,
+        "lPushName": "读一页就上瘾的大唐三百年历史",
+        "lastChapterIdx": 70,
+        "paperBook": {
+          "skuId": "12383576"
+        },
+        "copyrightChapterUids": [
+          132
+        ],
+        "blockSaveImg": 0,
+        "language": "zh-wr",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "webBookControl": 0,
+        "selfProduceIncentive": false,
+        "isAutoDownload": 1,
+        "newRating": 804,
+        "newRatingCount": 14180,
+        "newRatingDetail": {
+          "good": 11399,
+          "fair": 2383,
+          "poor": 398,
+          "recent": 36,
+          "title": "脍炙人口"
+        }
+      },
+      "searchIdx": 31,
+      "type": 0,
+      "readingCount": 848
+    },
+    {
+      "bookInfo": {
+        "bookId": "3300071803",
+        "title": "门阀|“中古第一家族”琅琊王氏传承千年的成事智慧（独家首发）",
+        "author": "南朝",
+        "cover": "https://cdn.weread.qq.com/weread/cover/45/cpplatform_q1oinarbezg6tjknar2frm/t6_cpplatform_q1oinarbezg6tjknar2frm1695374996.jpg",
+        "version": 673670643,
+        "format": "epub",
+        "type": 0,
+        "price": 45,
+        "originalPrice": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payingStatus": 2,
+        "payType": 1048577,
+        "intro": "首部通俗讲述“中古第一家族”琅琊王氏崛起过程的历史作品。琅琊王氏鼎盛300多年，培养了50多个宰相，类似今天市长、省长级别的高官更是不可计数，还有王羲之为代表的100多位文化名人。堪称古代最牛公务员家族。本书以电影般的叙事手法，全景讲述了琅琊王氏的崛起过程，以及他们与颍川庾氏、陈郡谢氏等豪门，以及与王室之间的百年博弈。\n成大事者，慢半拍。本书总结提炼了琅琊王氏的家训、家风，发现他们在每次遇到危机的时候都有意慢人半拍。这种深藏九地之下，以静制动，后发制人的大智慧，让他们超越了同时代所有先下手为强的竞争者。\n旧时王谢堂前燕，飞入寻常百姓家。这里的“王”指向一个藏在历史深处的家族：琅琊王氏。他们鼎盛300多年，在幕后操纵着一个王朝的兴衰。即使高坐御塌上的皇帝，也只是他们家族的代理人。他们被誉为“中古第一家族”。本书钩沉史料，全景式记录这个家族的崛起之路，并揭示了他们基业长青的关键所在：成大事者，慢半拍。\n深藏九地之下，才能蓄积冲天之势\n这个家族的奠基人是卧冰求鲤的主角王祥，一千多年来，他被打上愚孝的烙印。但我们不知道的是，孝顺的名气传出去不久，他就被邀请做官。他无意于从低阶幕僚做起，隐居深山，几十年不出。直到名气传遍天下，他才接过曹魏的橄榄枝。甫一出山，就位居九卿。\n在别人狂热的时候清醒，才能看清大局\n公元307年，八王之乱引发西晋内斗。当其他豪门前仆后继地卷入混战，想要分一杯羹的时候，家族第三代的代表人物王导却冷眼旁观，悄悄把目光投向了一直被忽视的江东，开拓出全新的发展基地。\n避其锋锐，寻机而动，才能后发制人\n公元318年，靠着王导辅佐才建立东晋的司马睿，登基伊始，就打压琅琊王氏。王导不争不怒，步步退让，直到皇帝的政策伤害到几乎所有豪门的利益时，他才暗示堂兄王敦起兵讨伐，彻底控制王室，开创了门阀时代。",
+        "centPrice": 4500,
+        "finished": 1,
+        "maxFreeChapter": 8,
+        "maxFreeInfo": {
+          "maxFreeChapterIdx": 8,
+          "maxFreeChapterUid": 69,
+          "maxFreeChapterRatio": 8
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": 16566968,
+        "publishTime": "2023-07-01 00:00:00",
+        "category": "历史-历史小说",
+        "categories": [
+          {
+            "categoryId": 200000,
+            "subCategoryId": 200004,
+            "categoryType": 0,
+            "title": "历史-历史小说"
+          }
+        ],
+        "hasLecture": 0,
+        "lastChapterIdx": 79,
+        "paperBook": {
+          "skuId": ""
+        },
+        "copyrightChapterUids": [
+          63
+        ],
+        "blockSaveImg": 0,
+        "language": "zh-wr",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "webBookControl": 0,
+        "selfProduceIncentive": false,
+        "isAutoDownload": 1,
+        "newRating": 875,
+        "newRatingCount": 5962,
+        "newRatingDetail": {
+          "good": 5263,
+          "fair": 552,
+          "poor": 147,
+          "recent": 114,
+          "title": "好评如潮"
+        }
+      },
+      "searchIdx": 32,
+      "type": 0,
+      "readingCount": 835
+    },
+    {
+      "bookInfo": {
+        "bookId": "840995",
+        "title": "万历十五年（精装版）",
+        "author": "黄仁宇",
+        "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/995/840995/t6_840995.jpg",
+        "version": 243400658,
+        "format": "epub",
+        "type": 0,
+        "price": 19.6,
+        "originalPrice": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payingStatus": 2,
+        "payType": 1048577,
+        "intro": "热播反腐剧《人民的名义》多次提到《万历十五年》，为什么这么多人研究这本书呢？此书是美籍华裔历史学家黄仁宇先生的成名之作，也是他的代表作之一，融会黄先生数十年人生经验与治学体会于一体，首次以“大历史观”分析明代社会之症结，观察现代中国之来路，发人深思。书名虽为万历十五年，然而其内容却俯瞰了整个明朝的兴衰，并且告诉我们与以往历史书中不同的海瑞、张居正……读黄仁宇的书，你会深刻体会“历史给人以智慧”。这是一部打开中国人视野的经典之作，被誉为“像一道匕首，撕开了由意识形态统治历史写作的铁幕”。史景迁、牟复礼、杨联陞、刘志琴、陈学霖、赵世瑜、朱学勤、杨念群、江晓原、萧功秦、商传、樊树志、毛佩琦、厄普代克、王小波、王朔、谢冕、易中天、吴思等国内外众多名家一致推荐！",
+        "centPrice": 1960,
+        "finished": 1,
+        "maxFreeChapter": 5,
+        "maxFreeInfo": {
+          "maxFreeChapterIdx": 5,
+          "maxFreeChapterUid": 19,
+          "maxFreeChapterRatio": 48
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": 1135052,
+        "publishTime": "2015-08-01 00:00:00",
+        "category": "历史-中国古代",
+        "categories": [
+          {
+            "categoryId": 200000,
+            "subCategoryId": 200007,
+            "categoryType": 0,
+            "title": "历史-中国古代"
+          }
+        ],
+        "hasLecture": 0,
+        "lPushName": "析明代之症结 观中国之来路",
+        "lastChapterIdx": 15,
+        "paperBook": {
+          "skuId": "12253033"
+        },
+        "copyrightChapterUids": [
+          16
+        ],
+        "blockSaveImg": 0,
+        "language": "zh-CN",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "webBookControl": 0,
+        "selfProduceIncentive": false,
+        "isAutoDownload": 1,
+        "newRating": 831,
+        "newRatingCount": 51480,
+        "newRatingDetail": {
+          "good": 42813,
+          "fair": 8274,
+          "poor": 393,
+          "recent": 97,
+          "title": "脍炙人口"
+        }
+      },
+      "searchIdx": 33,
+      "type": 0,
+      "readingCount": 822
+    },
+    {
+      "bookInfo": {
+        "bookId": "851459",
+        "title": "论语",
+        "author": "孔丘著 陈典译注",
+        "translator": "陈典",
+        "cover": "https://cdn.weread.qq.com/weread/cover/60/YueWen_851459/t6_YueWen_851459.jpg",
+        "version": 2065110621,
+        "format": "epub",
+        "type": 0,
+        "price": 7.99,
+        "originalPrice": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payingStatus": 1,
+        "payType": 4097,
+        "intro": "古人半部《论语》治天下，今人半部《论语》修自身。尽管《论语》只是一些简单的对话，但包含了大量为人处世的大原则、大道理。国学大师南怀瑾先生曾形象地把孔子创始的儒家思想比作“粮食店”。可以说，孔子在《论语》中提出的思想，很多都是我们这个民族乃至全人类的“精神食粮”。《论语》与《大学》《中庸》《孟子》合称为“四书”，是儒家经典著作之一。《论语》首创语录之体，记录了孔子及其弟子们的言行，书中用简洁而又含义隽永的语言，讲述了修身、齐家、治国、平天下的至理名言。",
+        "centPrice": 799,
+        "finished": 1,
+        "maxFreeChapter": 6,
+        "maxFreeInfo": {
+          "maxFreeChapterIdx": 6,
+          "maxFreeChapterUid": 6,
+          "maxFreeChapterRatio": 30
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": 16796623,
+        "publishTime": "2016-12-01 00:00:00",
+        "category": "哲学宗教-东方哲学",
+        "categories": [
+          {
+            "categoryId": 600000,
+            "subCategoryId": 600001,
+            "categoryType": 0,
+            "title": "哲学宗教-东方哲学"
+          },
+          {
+            "categoryId": 200000,
+            "subCategoryId": 200002,
+            "categoryType": 0,
+            "title": "历史-历史典籍"
+          }
+        ],
+        "hasLecture": 1,
+        "lastChapterIdx": 23,
+        "paperBook": {
+          "skuId": "12014397"
+        },
+        "copyrightChapterUids": [
+          2
+        ],
+        "blockSaveImg": 0,
+        "language": "zh",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "webBookControl": 0,
+        "selfProduceIncentive": false,
+        "isAutoDownload": 1,
+        "newRating": 865,
+        "newRatingCount": 8070,
+        "newRatingDetail": {
+          "good": 6986,
+          "fair": 760,
+          "poor": 324,
+          "recent": 26,
+          "title": "好评如潮"
+        }
+      },
+      "searchIdx": 34,
+      "type": 0,
+      "readingCount": 813
+    },
+    {
+      "bookInfo": {
+        "bookId": "35039171",
+        "title": "历史深处的民国（全集）",
+        "author": "江城",
+        "cover": "https://cdn.weread.qq.com/weread/cover/27/yuewen_35039171/t6_yuewen_350391711678699158.jpg",
+        "version": 2064053991,
+        "format": "epub",
+        "type": 0,
+        "price": 16.99,
+        "originalPrice": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payingStatus": 2,
+        "payType": 1048577,
+        "intro": "这是一套关于1840～1945百年正史的彪悍史书。是一套全面解读晚清、共和、抗战的长篇历史力作。从来没有一本关于民国的书籍，能像《历史深处的民国》这样，全面、真实、透彻、有趣地将民国这段历史讲明白说清楚。作者在精研民国史料的基础上，以尊重史实的严谨态度创作，以年代和具体人物为主线，用通俗易懂、幽默风趣的语言风格行笔，全新讲述了1840～1945这百年间的一些我们熟悉的人做过的一些我们并不熟悉的事……“1晚清”全景勾勒了从1840到1911前后近七十年波澜壮阔的历史，重点描述了清王朝内部改革力量曾国藩、李鸿章、袁世凯，清朝统治者慈禧、光绪，在野力量革命派、立宪派三方，围绕该挽救清朝还是推倒清朝重来而展开的一系列惊心动魄的故事。“2共和”着重描述了1911到1925年前后，以袁世凯、段祺瑞、冯国璋、张作霖、吴佩孚、冯玉祥、阎锡山为代表的北洋势力和以孙中山、黄兴、宋教仁为首的革命势力为推动中国走向何方而先合作后斗争的故事。重点关注了辛亥革命为什么可以成功、宋教仁被刺案的真相、推动清王朝倒掉的北洋势力从内斗走向灭亡以及革命派为理想中的共和国而作出的不懈努力。从不同的角度还原了不同群体在那个时代的不同政治追求与爱恨情仇，被蓄意掩盖的历史隐秘得到了充分揭示。",
+        "centPrice": 1699,
+        "finished": 1,
+        "maxFreeChapter": 11,
+        "maxFreeInfo": {
+          "maxFreeChapterIdx": 11,
+          "maxFreeChapterUid": 389,
+          "maxFreeChapterRatio": 6
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": 16796623,
+        "publishTime": "2015-10-30 00:00:00",
+        "category": "历史-历史读物",
+        "categories": [
+          {
+            "categoryId": 200000,
+            "subCategoryId": 200003,
+            "categoryType": 0,
+            "title": "历史-历史读物"
+          }
+        ],
+        "hasLecture": 0,
+        "lastChapterIdx": 197,
+        "paperBook": {
+          "skuId": "11559277"
+        },
+        "copyrightChapterUids": [
+          380,
+          382,
+          403,
+          433
+        ],
+        "blockSaveImg": 0,
+        "language": "zh-wr",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "webBookControl": 0,
+        "selfProduceIncentive": false,
+        "isAutoDownload": 1,
+        "newRating": 880,
+        "newRatingCount": 3606,
+        "newRatingDetail": {
+          "good": 3199,
+          "fair": 246,
+          "poor": 161,
+          "recent": 67,
+          "title": "好评如潮"
+        }
+      },
+      "searchIdx": 35,
+      "type": 0,
+      "readingCount": 779
+    },
+    {
+      "bookInfo": {
+        "bookId": "3300064259",
+        "title": "弃长安（《长安三万里》背后的大唐之变和历史真相）",
+        "author": "张明扬",
+        "cover": "https://cdn.weread.qq.com/weread/cover/50/cpplatform_2gsdqbnn8ehtt9wkwjztqj/t6_cpplatform_2gsdqbnn8ehtt9wkwjztqj1689577123.jpg",
+        "version": 1886237870,
+        "format": "epub",
+        "type": 0,
+        "price": 19.99,
+        "originalPrice": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payingStatus": 2,
+        "payType": 1048577,
+        "intro": "本书是一部讲述唐朝安史之乱时期历史过程与人物命运的通俗作品，以安史之乱中多位关键历史人物，即李林甫、杨国忠、安禄山、颜杲卿、哥舒翰、杨玉环、李亨、张巡等人的“弃长安”经历为线索，聚焦唐朝由盛转衰过程中的重要议题，以乱离亲历之人的经历解释“变乱何以爆发”与“盛世何以崩陷”，以此重新刻画安史之乱时期的完整历史图景。",
+        "centPrice": 1999,
+        "finished": 1,
+        "maxFreeChapter": 5,
+        "maxFreeInfo": {
+          "maxFreeChapterIdx": 5,
+          "maxFreeChapterUid": 5,
+          "maxFreeChapterRatio": 21
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": -2859052,
+        "publishTime": "2022-01-01 00:00:00",
+        "category": "历史-中国古代",
+        "categories": [
+          {
+            "categoryId": 200000,
+            "subCategoryId": 200007,
+            "categoryType": 0,
+            "title": "历史-中国古代"
+          }
+        ],
+        "hasLecture": 0,
+        "lastChapterIdx": 16,
+        "paperBook": {
+          "skuId": ""
+        },
+        "copyrightChapterUids": [
+          2
+        ],
+        "blockSaveImg": 0,
+        "language": "zh-CN",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "webBookControl": 0,
+        "selfProduceIncentive": false,
+        "isAutoDownload": 1,
+        "newRating": 906,
+        "newRatingCount": 11594,
+        "newRatingDetail": {
+          "good": 10812,
+          "fair": 701,
+          "poor": 81,
+          "recent": 158,
+          "title": "神作"
+        }
+      },
+      "searchIdx": 36,
+      "type": 0,
+      "readingCount": 775
+    },
+    {
+      "bookInfo": {
+        "bookId": "3300054712",
+        "title": "三国争霸（全三册）",
+        "author": "渤海小吏",
+        "cover": "https://cdn.weread.qq.com/weread/cover/20/cpplatform_n2g8fnd9eu4fj5fssec8sy/t6_cpplatform_n2g8fnd9eu4fj5fssec8sy1680848708.jpg",
+        "version": 1805665539,
+        "format": "epub",
+        "type": 0,
+        "price": 59.9,
+        "originalPrice": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payingStatus": 2,
+        "payType": 1048577,
+        "intro": "本书采用破案式写法寻找历史的真相，时而悬念迭起，时而拨云见日；通过描写14场战争和阴谋类政变，深度剖析了历史关键人物做决策时所依据的底层逻辑、人情世故和政治生态，让我们在读懂历史的同时，也看懂了人性；用376个问题串联起东汉末年与三国的历史，比如：为什么说曹操的人生是无法复制的？古代弓兵箭阵为什么要“左射右，右射左”？为什么“子午谷之谋”注定不会成功？既有知识性，又具有故事性；精心绘制的130多幅地图，帮助我们从地理的角度搞清楚历史的真相。跟着渤海小吏，读一部不一样的三国史！",
+        "centPrice": 5990,
+        "finished": 1,
+        "maxFreeChapter": 14,
+        "maxFreeInfo": {
+          "maxFreeChapterIdx": 14,
+          "maxFreeChapterUid": 123,
+          "maxFreeChapterRatio": 61
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": 20540,
+        "publishTime": "2022-11-01 00:00:00",
+        "category": "历史-中国古代",
+        "categories": [
+          {
+            "categoryId": 200000,
+            "subCategoryId": 200007,
+            "categoryType": 0,
+            "title": "历史-中国古代"
+          }
+        ],
+        "hasLecture": 0,
+        "lastChapterIdx": 111,
+        "paperBook": {
+          "skuId": ""
+        },
+        "copyrightChapterUids": [
+          2,
+          113,
+          153,
+          193
+        ],
+        "blockSaveImg": 0,
+        "language": "zh",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "webBookControl": 0,
+        "selfProduceIncentive": false,
+        "isAutoDownload": 1,
+        "newRating": 881,
+        "newRatingCount": 5138,
+        "newRatingDetail": {
+          "good": 4631,
+          "fair": 350,
+          "poor": 157,
+          "recent": 50,
+          "title": "好评如潮"
+        }
+      },
+      "searchIdx": 37,
+      "type": 0,
+      "readingCount": 723
+    },
+    {
+      "bookInfo": {
+        "bookId": "3300114492",
+        "title": "南北归一（全三册）",
+        "author": "渤海小吏",
+        "cover": "https://cdn.weread.qq.com/weread/cover/32/cpplatform_mn84p55c5jd9dhlr3ujtt1/t6_cpplatform_mn84p55c5jd9dhlr3ujtt11725876325.jpg",
+        "version": 309349815,
+        "format": "epub",
+        "type": 0,
+        "price": 109,
+        "originalPrice": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payingStatus": 2,
+        "payType": 1048577,
+        "intro": "本书通过16场大战，讲述了东晋末年与南朝的宋、齐、梁、陈四朝，北朝的北魏、东西魏、北齐与北周，最后统一于隋的近200年的历史。本书通过关键人物串起阅读南北朝历史的谱系，把刘裕、拓跋珪、刘义隆、拓跋焘、萧道成、冯太后、拓跋宏、尔朱荣、高欢、宇文泰、杨坚等串联起来，让大家迅速了解这段最为混乱分裂的历史。北人南下，为南北朝盛衰之总纲。当北人不再南下，北国能够调理夷夏纷争、融合儒释道文化，南北分裂的大乱世也就要终结了。“时来天地皆同力”，杨坚顺势而为，统一了已动乱三百余年的大江南北。“豪杰千年往事，渔樵一曲高歌”，一幅崭新的画卷即将徐徐展开，一个气度恢宏、气象万千的盛世就要来了！",
+        "centPrice": 10900,
+        "finished": 1,
+        "maxFreeChapter": 17,
+        "maxFreeInfo": {
+          "maxFreeChapterIdx": 17,
+          "maxFreeChapterUid": 17,
+          "maxFreeChapterRatio": 14
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": 20540,
+        "publishTime": "2024-02-01 00:00:00",
+        "category": "历史-中国古代",
+        "categories": [
+          {
+            "categoryId": 200000,
+            "subCategoryId": 200007,
+            "categoryType": 0,
+            "title": "历史-中国古代"
+          }
+        ],
+        "hasLecture": 0,
+        "lastChapterIdx": 116,
+        "paperBook": {
+          "skuId": ""
+        },
+        "copyrightChapterUids": [
+          2,
+          4,
+          54,
+          88
+        ],
+        "blockSaveImg": 0,
+        "language": "zh-wr",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "webBookControl": 0,
+        "selfProduceIncentive": false,
+        "isAutoDownload": 1,
+        "newRating": 878,
+        "newRatingCount": 842,
+        "newRatingDetail": {
+          "good": 774,
+          "fair": 50,
+          "poor": 18,
+          "recent": 59,
+          "title": "好评如潮"
+        }
+      },
+      "searchIdx": 38,
+      "type": 0,
+      "readingCount": 715
+    },
+    {
+      "bookInfo": {
+        "bookId": "44487443",
+        "title": "二十四史：完本精校大全集（中华古籍国学宝典文库）",
+        "author": "尹小林校注",
+        "cover": "https://cdn.weread.qq.com/weread/cover/36/YueWen_44487443/t6_YueWen_44487443.jpg",
+        "version": 1923425566,
+        "format": "epub",
+        "type": 0,
+        "price": 544.99,
+        "originalPrice": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payingStatus": 1,
+        "payType": 4097,
+        "intro": "本书由国学网创办者、首都师范大学电子文献研究所所长尹小林携汤一介、冯其庸、庞朴、陈来、白化文、李零、孙家洲、王立群、佐藤利行、方铭、邓小军等百位专家学者、教授历经二十余年编纂、点校、排版制作而成，涵盖（史记、汉书、后汉书、三国志、晋书、宋书、南齐书、梁书、陈书、魏书、北齐书、周书、南史、北史、隋书、旧唐书、新唐书、旧五代史、新五代史、宋史、辽史、金史、元史、明史）的合辑，记载了从黄帝到清末四千多年的史事、人物、经济、文化、政治、军事、教育、典章制度、天文、地理、灾异等等，是中华文化的重要组成部分，具有极高的文学价值和史料价值。在本套《二十四史》中，《史记》和《汉书》以民国百衲本为底本，其余史书则全部以武英殿本的《二十四史》为底本，各本在勘校过程中，都参考了其有关的善本，订正了武英殿本中的讹误，但其他部分尽可能保持了史籍的原汁原味，包括人名、地名中的异体字等都一般不改，古体字和通假字也一般不作修改，为读者再现史籍原貌。",
+        "centPrice": 54499,
+        "finished": 1,
+        "maxFreeChapter": 449,
+        "maxFreeInfo": {
+          "maxFreeChapterIdx": 449,
+          "maxFreeChapterUid": 449,
+          "maxFreeChapterRatio": 82
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": 9454704,
+        "publishTime": "2022-07-01 00:00:00",
+        "category": "历史-历史典籍",
+        "categories": [
+          {
+            "categoryId": 200000,
+            "subCategoryId": 200002,
+            "categoryType": 0,
+            "title": "历史-历史典籍"
+          }
+        ],
+        "hasLecture": 0,
+        "lastChapterIdx": 3338,
+        "paperBook": {
+          "skuId": ""
+        },
+        "copyrightChapterUids": [],
+        "blockSaveImg": 0,
+        "language": "zh",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "webBookControl": 0,
+        "selfProduceIncentive": false,
+        "isAutoDownload": 1,
+        "newRating": 890,
+        "newRatingCount": 334,
+        "newRatingDetail": {
+          "good": 300,
+          "fair": 16,
+          "poor": 18,
+          "recent": 11,
+          "title": ""
+        }
+      },
+      "searchIdx": 39,
+      "type": 0,
+      "readingCount": 705
+    },
+    {
+      "bookInfo": {
+        "bookId": "843246",
+        "title": "雍正皇帝（全集）",
+        "author": "二月河",
+        "cover": "https://cdn.weread.qq.com/weread/cover/1/yuewen_843246/t6_yuewen_8432461715150048.jpg",
+        "version": 1826823814,
+        "format": "epub",
+        "type": 0,
+        "price": 29.99,
+        "originalPrice": 0,
+        "soldout": 0,
+        "bookStatus": 1,
+        "payingStatus": 2,
+        "payType": 1048577,
+        "intro": "帝王行止、宫闱秘闻素来为读者关心，本书描写鲜为人知的清廷生活，却又不拘囿于那小小的紫禁城。阿哥党争，杀机隐隐，龙庭易主，雍正险胜。改诏说，弑父说，继位说？一段历史，几多疑云，扑朔迷离，令人难解难分。作者用史笔著文，用文笔立史，庙堂之高，江湖之远，无不尽收笔底。上至典章制度、宫廷建筑、饮食服饰、礼仪乐律，娓娓道来，书卷气浓；下至勾栏瓦舍、寺庙堂肆、市井乡野、客旅古渡，徐徐展开，风情万种。阿哥逐鹿，明争暗斗，字字权谋机诈；女伶歌伎，绕梁余音，句句回肠荡气。其情节铺设，天矫跌宕，人物塑造，浓淡相宜，谋篇均别出心裁；以思想为经，艺术为纬，鸟瞰历史，探究人生，非大家而不可为。",
+        "centPrice": 2999,
+        "finished": 1,
+        "maxFreeChapter": 25,
+        "maxFreeInfo": {
+          "maxFreeChapterIdx": 25,
+          "maxFreeChapterUid": 187,
+          "maxFreeChapterRatio": 73
+        },
+        "free": 0,
+        "mcardDiscount": 0,
+        "ispub": 1,
+        "extra_type": 5,
+        "cpid": 6701554,
+        "publishTime": "2009-09-01 00:00:00",
+        "category": "历史-历史小说",
+        "categories": [
+          {
+            "categoryId": 200000,
+            "subCategoryId": 200004,
+            "categoryType": 0,
+            "title": "历史-历史小说"
+          }
+        ],
+        "hasLecture": 1,
+        "lPushName": "二月河经典历史著作揭秘雍正王朝",
+        "lastChapterIdx": 166,
+        "paperBook": {
+          "skuId": ""
+        },
+        "copyrightChapterUids": [
+          164,
+          166,
+          223,
+          277
+        ],
+        "blockSaveImg": 0,
+        "language": "zh-CN",
+        "isTraditionalChinese": false,
+        "hideUpdateTime": false,
+        "isEPUBComics": 0,
+        "isVerticalLayout": 0,
+        "isShowTTS": 1,
+        "webBookControl": 0,
+        "selfProduceIncentive": false,
+        "isAutoDownload": 1,
+        "newRating": 828,
+        "newRatingCount": 13470,
+        "newRatingDetail": {
+          "good": 11171,
+          "fair": 2032,
+          "poor": 267,
+          "recent": 25,
+          "title": "脍炙人口"
+        }
+      },
+      "searchIdx": 40,
+      "type": 0,
+      "readingCount": 702
+    }
+  ],
+  "hasMore": 1,
+  "totalCount": 29117
+}

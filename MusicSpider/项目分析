@@ -1,0 +1,51 @@
+需求：抓取某原创音乐网站上的整站数据，一共50页
+
+1.获取歌曲列表，提取歌曲歌名，歌曲首页地址（歌曲的ID）
+    1.requests发送请求，获取页面html
+    2.解析HTML，提取歌名和歌曲ID,首页地址
+
+    地址：https://5sing.kugou.com/yc/list?t=2&l=&s=&p=1
+2.通过歌曲的ID获取歌曲的下载地址
+    1.requests发送请求，获取歌曲的下载地址
+
+    地址：https://5sservice.kugou.com/song/getsongurl
+    参数：
+        '''
+            appid: 2918
+            clientver: 1000
+            mid: fff50598ce9d2f56826fa2f984bdf2ac
+            uuid: fff50598ce9d2f56826fa2f984bdf2ac
+            dfid: 11RUnX3K5HCU0LEGQB4WkqTO
+            songid: 4372795         （歌曲ID）
+            songtype: yc
+            version: 6.6.72
+            clienttime: 1718851452075           （时间戳）
+            signature: 7f2b1fd9e00733534ba1e000da02c782         （未知生成）
+        '''
+
+    签名生成参数规则：
+        o = 5uytoxQewcvIc1gn1PlNF0T2jbbOzRl
+        res = o + 请求参数（转换为字符串格式） + o
+        调用函数 g(res)
+
+'5uytoxQewcvIc1gn1PlNF0T2jbbOzRl
+appid=2918
+clienttime=1718864617946
+clientver=1000
+dfid=11RUnX3K5HCU0LEGQB4WkqTO
+mid=fff50598ce9d2f56826fa2f984bdf2ac
+songid=4372442
+songtype=yc
+uuid=fff50598ce9d2f56826fa2f984bdf2ac
+version=6.6.72
+5uytoxQewcvIc1gn1PlNF0T2jbbOzRl'
+
+3.下载歌曲保存
+    1.通过requests下载歌曲保存为文件
+
+
+50页，每页20首歌，每首歌2个请求 50+2000 = 2050
+
+技术点：
+    requests + xpath + sj逆向的技术 + jsonpath + 并发 + IP池 + cookie池
+

@@ -1,0 +1,63 @@
+喜讯：学院教职工参加2023年省直机关工会第二片区羽毛球赛创造佳绩 
+                         
+                         
+                             
+                                来源：工会
+                             
+                            
+                             
+                                作者：
+                             
+                              
+                                 摄影：
+                              
+                             
+                                发布时间：2023/11/24 17:37:51
+                             
+                             
+        function dosubc1084267()
+        {
+            try{
+                var ua = navigator.userAgent.toLowerCase();
+                if(ua.indexOf("msie 8")>-1)
+                {
+                    window.external.AddToFavoritesBar(document.location.href,document.title,"");//IE8
+                }else{
+                    if (window.external || document.all) 
+                    {
+                        window.external.addFavorite(document.location.href, document.title);
+                    }else if(window.sidebar)
+                    {
+                        window.sidebar.addPanel( document.title, document.location.href, "");//firefox
+                    }
+                }
+        
+            }
+            catch (e){alert("无法自动添加到收藏夹，请使用 Ctrl + d 手动添加");}
+        } 
+         打印      收藏 
+                         
+                     
+                    
+                   
+                
+
+
+
+ 
+                         
+ 11月21日至22日，省直机关工会第二片区职工羽毛球赛在省人大羽毛球管举行，共有来自省直机关单位及直属事业单位14支队伍参赛，比赛第一阶段采用小组循环赛、第二阶段采用淘汰赛方式进行，经过两天的激烈角逐，学院与贵州机电职业技术学院组队，代表省工业和信息化厅参赛成功夺得冠军。 
+ 参赛队员在本次比赛中充分展现了高超的球技和奋勇拼搏的精神风貌，增进了与各省直单位的交流和友谊，提升了影响力。学院将持续以“运动诠释健康，体育赋予力量”的理念积极组织教职工参与各项体育活动，丰富教职工业余生活，努力营造运动健康、快乐工作和生活的良好风尚。 
+ 
+ 
+ 
+ 
+ 
+                     
+
+ 
+                       
+                      
+ 
+    
+       下一篇： 信息与智能电子系“寝室创意全家福”比赛圆满结束

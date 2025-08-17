@@ -1,0 +1,2273 @@
+{
+  "movieList": {
+    "list": [
+      {
+        "avgSeatView": "1.3%",
+        "avgShowView": "2.0",
+        "boxRate": "43.6%",
+        "boxSplitUnit": {
+          "num": "&#xed8f;&#xeba2;&#xe132;&#xf05a;.&#xe886;&#xeba2;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1486817,
+          "movieName": "酱园弄·悬案",
+          "releaseInfo": "上映4天"
+        },
+        "showCount": 147637,
+        "showCountRate": "39.2%",
+        "splitBoxRate": "43.2%",
+        "splitBoxSplitUnit": {
+          "num": "&#xec4b;&#xe83d;&#xf16b;.&#xf16b;&#xeba2;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "2.28亿",
+        "sumSplitBoxDesc": "2.02亿"
+      },
+      {
+        "avgSeatView": "1.4%",
+        "avgShowView": "1.7",
+        "boxRate": "17.4%",
+        "boxSplitUnit": {
+          "num": "&#xf16b;&#xe886;&#xec4b;.&#xf05a;&#xe83d;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1490634,
+          "movieName": "新·驯龙高手",
+          "releaseInfo": "上映12天"
+        },
+        "showCount": 59536,
+        "showCountRate": "15.8%",
+        "splitBoxRate": "17.3%",
+        "splitBoxSplitUnit": {
+          "num": "&#xe583;&#xf05a;&#xe583;.&#xf05a;&#xec4b;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1.77亿",
+        "sumSplitBoxDesc": "1.59亿"
+      },
+      {
+        "avgSeatView": "1.5%",
+        "avgShowView": "1.7",
+        "boxRate": "8.1%",
+        "boxSplitUnit": {
+          "num": "&#xe886;&#xeba2;&#xed8f;.&#xe886;&#xe583;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1259920,
+          "movieName": "碟中谍8：最终清算",
+          "releaseInfo": "上映26天"
+        },
+        "showCount": 26143,
+        "showCountRate": "6.9%",
+        "splitBoxRate": "8.3%",
+        "splitBoxSplitUnit": {
+          "num": "&#xed8f;&#xf05a;&#xe583;.&#xec4b;&#xf23f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "4.40亿",
+        "sumSplitBoxDesc": "3.92亿"
+      },
+      {
+        "avgSeatView": "1.4%",
+        "avgShowView": "1.4",
+        "boxRate": "8.0%",
+        "boxSplitUnit": {
+          "num": "&#xed8f;&#xec4b;&#xf05a;.&#xe132;&#xed8f;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1413011,
+          "movieName": "分手清单",
+          "releaseInfo": "上映11天"
+        },
+        "showCount": 36595,
+        "showCountRate": "9.7%",
+        "splitBoxRate": "7.9%",
+        "splitBoxSplitUnit": {
+          "num": "&#xed8f;&#xe132;&#xf23f;.&#xe583;&#xe886;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "5368.5万",
+        "sumSplitBoxDesc": "4765.8万"
+      },
+      {
+        "avgSeatView": "1.4%",
+        "avgShowView": "1.5",
+        "boxRate": "6.2%",
+        "boxSplitUnit": {
+          "num": "&#xed8f;&#xe83d;&#xf16b;.&#xec4b;&#xeba2;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1490977,
+          "movieName": "时间之子",
+          "releaseInfo": "上映26天"
+        },
+        "showCount": 30262,
+        "showCountRate": "8.0%",
+        "splitBoxRate": "6.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xed8f;&#xe583;&#xf23f;.&#xe83d;&#xf23f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1.78亿",
+        "sumSplitBoxDesc": "1.57亿"
+      },
+      {
+        "avgSeatView": "73.5%",
+        "avgShowView": "269.1",
+        "boxRate": "3.0%",
+        "boxSplitUnit": {
+          "num": "&#xe132;&#xe83d;.&#xe132;&#xf16b;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1543116,
+          "movieName": "名侦探柯南：独眼的残像",
+          "releaseInfo": "点映"
+        },
+        "showCount": 46,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "3.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xe132;&#xeba2;.&#xf16b;&#xe83d;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "75.7万",
+        "sumSplitBoxDesc": "70.4万"
+      },
+      {
+        "avgSeatView": "31.7%",
+        "avgShowView": "105.6",
+        "boxRate": "3.0%",
+        "boxSplitUnit": {
+          "num": "&#xe132;&#xf16b;.&#xf23f;&#xe886;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1454962,
+          "movieName": "F1：狂飙飞车",
+          "releaseInfo": "点映"
+        },
+        "showCount": 121,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "3.0%",
+        "splitBoxSplitUnit": {
+          "num": "&#xf23f;&#xe132;.&#xe583;&#xed8f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "205.6万",
+        "sumSplitBoxDesc": "188.0万"
+      },
+      {
+        "avgSeatView": "1.0%",
+        "avgShowView": "1.1",
+        "boxRate": "1.6%",
+        "boxSplitUnit": {
+          "num": "&#xf16b;&#xed8f;.&#xe132;&#xf16b;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1533937,
+          "movieName": "哆啦A梦：大雄的绘画奇遇记",
+          "releaseInfo": "上映25天"
+        },
+        "showCount": 10920,
+        "showCountRate": "2.9%",
+        "splitBoxRate": "1.6%",
+        "splitBoxSplitUnit": {
+          "num": "&#xe583;&#xe132;.&#xe83d;&#xed8f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1.08亿",
+        "sumSplitBoxDesc": "9700.4万"
+      },
+      {
+        "avgSeatView": "1.0%",
+        "avgShowView": "1.0",
+        "boxRate": "1.2%",
+        "boxSplitUnit": {
+          "num": "&#xe583;&#xed8f;.&#xe583;&#xf16b;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1298904,
+          "movieName": "疾速追杀：芭蕾杀姬",
+          "releaseInfo": "上映19天"
+        },
+        "showCount": 7770,
+        "showCountRate": "2.0%",
+        "splitBoxRate": "1.2%",
+        "splitBoxSplitUnit": {
+          "num": "&#xe886;&#xe132;.&#xe83d;&#xe83d;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "5132.7万",
+        "sumSplitBoxDesc": "4538.8万"
+      },
+      {
+        "avgSeatView": "1.1%",
+        "avgShowView": "1.1",
+        "boxRate": "1.0%",
+        "boxSplitUnit": {
+          "num": "&#xe886;&#xf16b;.&#xf05a;&#xed8f;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1263236,
+          "movieName": "星际宝贝史迪奇",
+          "releaseInfo": "上映33天"
+        },
+        "showCount": 5437,
+        "showCountRate": "1.4%",
+        "splitBoxRate": "0.9%",
+        "splitBoxSplitUnit": {
+          "num": "&#xe886;&#xed8f;.&#xec4b;&#xed8f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1.79亿",
+        "sumSplitBoxDesc": "1.59亿"
+      },
+      {
+        "avgSeatView": "1.1%",
+        "avgShowView": "1.2",
+        "boxRate": "0.8%",
+        "boxSplitUnit": {
+          "num": "&#xe886;&#xeba2;.&#xe132;&#xe83d;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1294273,
+          "movieName": "哪吒之魔童闹海",
+          "releaseInfo": ""
+        },
+        "showCount": 4299,
+        "showCountRate": "1.1%",
+        "splitBoxRate": "0.8%",
+        "splitBoxSplitUnit": {
+          "num": "&#xed8f;&#xf05a;.&#xec4b;&#xe583;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "154.43亿",
+        "sumSplitBoxDesc": "139.75亿"
+      },
+      {
+        "avgSeatView": "1.7%",
+        "avgShowView": "1.5",
+        "boxRate": "0.7%",
+        "boxSplitUnit": {
+          "num": "&#xed8f;&#xe132;.&#xf16b;&#xe583;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1511531,
+          "movieName": "好好说再见",
+          "releaseInfo": "上映5天"
+        },
+        "showCount": 2712,
+        "showCountRate": "0.7%",
+        "splitBoxRate": "0.7%",
+        "splitBoxSplitUnit": {
+          "num": "&#xed8f;&#xe132;.&#xed8f;&#xe886;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "308.7万",
+        "sumSplitBoxDesc": "301.8万"
+      },
+      {
+        "avgSeatView": "2.5%",
+        "avgShowView": "2.4",
+        "boxRate": "0.5%",
+        "boxSplitUnit": {
+          "num": "&#xed8f;&#xf16b;.&#xe583;&#xec4b;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1531345,
+          "movieName": "炽热年华",
+          "releaseInfo": "上映4天"
+        },
+        "showCount": 1344,
+        "showCountRate": "0.3%",
+        "splitBoxRate": "0.6%",
+        "splitBoxSplitUnit": {
+          "num": "&#xed8f;&#xf16b;.&#xe583;&#xe83d;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "285.1万",
+        "sumSplitBoxDesc": "283.7万"
+      },
+      {
+        "avgSeatView": "0.6%",
+        "avgShowView": "0.6",
+        "boxRate": "0.4%",
+        "boxSplitUnit": {
+          "num": "&#xed8f;&#xe886;.&#xe886;&#xf05a;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1523816,
+          "movieName": "红嫁衣",
+          "releaseInfo": "上映26天"
+        },
+        "showCount": 6364,
+        "showCountRate": "1.6%",
+        "splitBoxRate": "0.4%",
+        "splitBoxSplitUnit": {
+          "num": "&#xed8f;&#xeba2;.&#xf05a;&#xf05a;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "2193.3万",
+        "sumSplitBoxDesc": "1920.8万"
+      },
+      {
+        "avgSeatView": "1.1%",
+        "avgShowView": "1.3",
+        "boxRate": "0.4%",
+        "boxSplitUnit": {
+          "num": "&#xed8f;&#xed8f;.&#xed8f;&#xe583;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1500273,
+          "movieName": "地球特派员",
+          "releaseInfo": "点映"
+        },
+        "showCount": 2118,
+        "showCountRate": "0.5%",
+        "splitBoxRate": "0.4%",
+        "splitBoxSplitUnit": {
+          "num": "&#xec4b;.&#xec4b;&#xf16b;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "206.1万",
+        "sumSplitBoxDesc": "185.7万"
+      },
+      {
+        "avgSeatView": "0.3%",
+        "avgShowView": "0.4",
+        "boxRate": "0.4%",
+        "boxSplitUnit": {
+          "num": "&#xed8f;&#xeba2;.&#xec4b;&#xf05a;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1489683,
+          "movieName": "人生会议",
+          "releaseInfo": "点映"
+        },
+        "showCount": 8389,
+        "showCountRate": "2.2%",
+        "splitBoxRate": "0.4%",
+        "splitBoxSplitUnit": {
+          "num": "&#xec4b;.&#xf23f;&#xe583;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "371.9万",
+        "sumSplitBoxDesc": "330.2万"
+      },
+      {
+        "avgSeatView": "31.5%",
+        "avgShowView": "32.0",
+        "boxRate": "0.3%",
+        "boxSplitUnit": {
+          "num": "&#xe132;.&#xf16b;&#xe83d;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1452520,
+          "movieName": "一生交给党",
+          "releaseInfo": ""
+        },
+        "showCount": 71,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "0.3%",
+        "splitBoxSplitUnit": {
+          "num": "&#xe132;.&#xf16b;&#xeba2;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "411.2万",
+        "sumSplitBoxDesc": "408.5万"
+      },
+      {
+        "avgSeatView": "5.0%",
+        "avgShowView": "5.1",
+        "boxRate": "0.2%",
+        "boxSplitUnit": {
+          "num": "&#xf23f;.&#xf16b;&#xe83d;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1532831,
+          "movieName": "潜艇总动员：冒险岛",
+          "releaseInfo": "上映25天"
+        },
+        "showCount": 457,
+        "showCountRate": "0.1%",
+        "splitBoxRate": "0.2%",
+        "splitBoxSplitUnit": {
+          "num": "&#xe83d;.&#xe132;&#xec4b;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1011.8万",
+        "sumSplitBoxDesc": "961.3万"
+      },
+      {
+        "avgSeatView": "0.1%",
+        "avgShowView": "0.2",
+        "boxRate": "0.2%",
+        "boxSplitUnit": {
+          "num": "&#xf23f;.&#xed8f;&#xe886;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1506923,
+          "movieName": "阿克达拉",
+          "releaseInfo": "上映4天"
+        },
+        "showCount": 9237,
+        "showCountRate": "2.4%",
+        "splitBoxRate": "0.2%",
+        "splitBoxSplitUnit": {
+          "num": "&#xe83d;.&#xe132;&#xe132;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "22.2万",
+        "sumSplitBoxDesc": "20.9万"
+      },
+      {
+        "avgSeatView": "10.2%",
+        "avgShowView": "11.2",
+        "boxRate": "0.2%",
+        "boxSplitUnit": {
+          "num": "&#xe83d;.&#xe886;&#xed8f;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1439125,
+          "movieName": "永不失联的爱",
+          "releaseInfo": "上映36天"
+        },
+        "showCount": 180,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "0.2%",
+        "splitBoxSplitUnit": {
+          "num": "&#xe83d;.&#xeba2;&#xec4b;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "573.4万",
+        "sumSplitBoxDesc": "522.9万"
+      },
+      {
+        "avgSeatView": "0.8%",
+        "avgShowView": "0.8",
+        "boxRate": "0.2%",
+        "boxSplitUnit": {
+          "num": "&#xe83d;.&#xeba2;&#xe132;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1299156,
+          "movieName": "水饺皇后",
+          "releaseInfo": "上映56天"
+        },
+        "showCount": 1593,
+        "showCountRate": "0.4%",
+        "splitBoxRate": "0.2%",
+        "splitBoxSplitUnit": {
+          "num": "&#xf16b;.&#xe132;&#xed8f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "4.18亿",
+        "sumSplitBoxDesc": "3.76亿"
+      },
+      {
+        "avgSeatView": "0.2%",
+        "avgShowView": "0.3",
+        "boxRate": "0.1%",
+        "boxSplitUnit": {
+          "num": "&#xf16b;.&#xf16b;&#xf16b;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1505145,
+          "movieName": "私家侦探",
+          "releaseInfo": "上映25天"
+        },
+        "showCount": 4927,
+        "showCountRate": "1.3%",
+        "splitBoxRate": "0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xe583;.&#xec4b;&#xec4b;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "7216.7万",
+        "sumSplitBoxDesc": "6383.8万"
+      },
+      {
+        "avgSeatView": "0.4%",
+        "avgShowView": "0.4",
+        "boxRate": "0.1%",
+        "boxSplitUnit": {
+          "num": "&#xe886;.&#xe132;&#xe83d;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1222198,
+          "movieName": "艺术学院1994",
+          "releaseInfo": "上映4天"
+        },
+        "showCount": 1612,
+        "showCountRate": "0.4%",
+        "splitBoxRate": "0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xe886;.&#xf16b;&#xe132;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "55.5万",
+        "sumSplitBoxDesc": "50.7万"
+      },
+      {
+        "avgSeatView": "0.8%",
+        "avgShowView": "0.8",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xe886;.&#xf16b;&#xeba2;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 3780,
+          "movieName": "星月童话",
+          "releaseInfo": "上映11天"
+        },
+        "showCount": 743,
+        "showCountRate": "0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xe886;.&#xed8f;&#xe886;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "274.9万",
+        "sumSplitBoxDesc": "245.2万"
+      },
+      {
+        "avgSeatView": "4.3%",
+        "avgShowView": "5.9",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xe886;.&#xe583;&#xe886;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1550364,
+          "movieName": "决战梭鱼湾",
+          "releaseInfo": "点映"
+        },
+        "showCount": 110,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xe886;.&#xeba2;&#xec4b;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "2.3万",
+        "sumSplitBoxDesc": "2.0万"
+      },
+      {
+        "avgSeatView": "1.2%",
+        "avgShowView": "1.1",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xe886;.&#xed8f;&#xed8f;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 5357,
+          "movieName": "幽灵公主",
+          "releaseInfo": "上映55天"
+        },
+        "showCount": 483,
+        "showCountRate": "0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xed8f;.&#xf05a;&#xec4b;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1.11亿",
+        "sumSplitBoxDesc": "9888.0万"
+      },
+      {
+        "avgSeatView": "0.5%",
+        "avgShowView": "0.5",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xed8f;.&#xec4b;&#xec4b;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1405792,
+          "movieName": "三个火枪手：达达尼昂",
+          "releaseInfo": "上映4天"
+        },
+        "showCount": 976,
+        "showCountRate": "0.2%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xed8f;.&#xe132;&#xf05a;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "30.8万",
+        "sumSplitBoxDesc": "27.3万"
+      },
+      {
+        "avgSeatView": "32.5%",
+        "avgShowView": "48.1",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xed8f;.&#xf05a;&#xf05a;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1532473,
+          "movieName": "荣耀",
+          "releaseInfo": "上映60天"
+        },
+        "showCount": 9,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xed8f;.&#xf05a;&#xf05a;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "75.2万",
+        "sumSplitBoxDesc": "74.5万"
+      },
+      {
+        "avgSeatView": "0.4%",
+        "avgShowView": "0.5",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xed8f;.&#xf05a;&#xe886;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1502160,
+          "movieName": "但愿人长久",
+          "releaseInfo": "上映8天"
+        },
+        "showCount": 901,
+        "showCountRate": "0.2%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xed8f;.&#xf23f;&#xed8f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "36.4万",
+        "sumSplitBoxDesc": "32.3万"
+      },
+      {
+        "avgSeatView": "63.7%",
+        "avgShowView": "85.3",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xed8f;.&#xe132;&#xec4b;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1439001,
+          "movieName": "钢琴搬来搬去",
+          "releaseInfo": "上映60天"
+        },
+        "showCount": 7,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xed8f;.&#xe132;&#xec4b;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "93.2万",
+        "sumSplitBoxDesc": "92.9万"
+      },
+      {
+        "avgSeatView": "26.5%",
+        "avgShowView": "31.1",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xed8f;.&#xf23f;&#xf23f;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1490902,
+          "movieName": "射雕英雄传：侠之大者",
+          "releaseInfo": ""
+        },
+        "showCount": 12,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xed8f;.&#xe583;&#xec4b;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "6.89亿",
+        "sumSplitBoxDesc": "6.33亿"
+      },
+      {
+        "avgSeatView": "12.1%",
+        "avgShowView": "18.8",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xed8f;.&#xe83d;&#xf23f;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1425564,
+          "movieName": "折翼的天使",
+          "releaseInfo": "上映89天"
+        },
+        "showCount": 27,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xed8f;.&#xe83d;&#xe583;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "206.1万",
+        "sumSplitBoxDesc": "201.2万"
+      },
+      {
+        "avgSeatView": "0.8%",
+        "avgShowView": "0.8",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xed8f;.&#xe83d;&#xeba2;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 76387,
+          "movieName": "功夫梦：融合之道",
+          "releaseInfo": "上映18天"
+        },
+        "showCount": 460,
+        "showCountRate": "0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xed8f;.&#xf16b;&#xf05a;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "497.7万",
+        "sumSplitBoxDesc": "447.7万"
+      },
+      {
+        "avgSeatView": "1.6%",
+        "avgShowView": "1.4",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xed8f;.&#xf16b;&#xf23f;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1319,
+          "movieName": "情书",
+          "releaseInfo": ""
+        },
+        "showCount": 265,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xed8f;.&#xe583;&#xed8f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "8999.4万",
+        "sumSplitBoxDesc": "7952.2万"
+      },
+      {
+        "avgSeatView": "1.0%",
+        "avgShowView": "1.0",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xec4b;&#xe886;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1283,
+          "movieName": "攻壳机动队",
+          "releaseInfo": "上映46天"
+        },
+        "showCount": 214,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xf05a;&#xed8f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1530.3万",
+        "sumSplitBoxDesc": "1355.8万"
+      },
+      {
+        "avgSeatView": "13.0%",
+        "avgShowView": "14.9",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xf05a;&#xe583;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1567112,
+          "movieName": "回农村干大事",
+          "releaseInfo": "上映24天"
+        },
+        "showCount": 14,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xf05a;&#xe583;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "38.4万",
+        "sumSplitBoxDesc": "38.0万"
+      },
+      {
+        "avgSeatView": "58.2%",
+        "avgShowView": "197.0",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xf05a;&#xe886;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1516739,
+          "movieName": "北极荒原",
+          "releaseInfo": "展映"
+        },
+        "showCount": 1,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xe132;&#xf05a;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "207.6万",
+        "sumSplitBoxDesc": "193.2万"
+      },
+      {
+        "avgSeatView": "0.5%",
+        "avgShowView": "0.5",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xe132;&#xec4b;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1493350,
+          "movieName": "我的世界大电影",
+          "releaseInfo": "上映82天"
+        },
+        "showCount": 432,
+        "showCountRate": "0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xf23f;&#xec4b;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "2.12亿",
+        "sumSplitBoxDesc": "1.89亿"
+      },
+      {
+        "avgSeatView": "0.4%",
+        "avgShowView": "0.4",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xe132;&#xe132;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1500945,
+          "movieName": "猎金·游戏",
+          "releaseInfo": "上映55天"
+        },
+        "showCount": 482,
+        "showCountRate": "0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xf23f;&#xf05a;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "2.98亿",
+        "sumSplitBoxDesc": "2.66亿"
+      },
+      {
+        "avgSeatView": "4.8%",
+        "avgShowView": "4.5",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xe132;&#xed8f;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1475138,
+          "movieName": "地上的云朵",
+          "releaseInfo": "上映49天"
+        },
+        "showCount": 52,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xe132;&#xed8f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "533.2万",
+        "sumSplitBoxDesc": "529.7万"
+      },
+      {
+        "avgSeatView": "5.6%",
+        "avgShowView": "5.7",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xe132;&#xeba2;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1427899,
+          "movieName": "天宝",
+          "releaseInfo": "点映"
+        },
+        "showCount": 38,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xe132;&#xeba2;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "5.9万",
+        "sumSplitBoxDesc": "5.9万"
+      },
+      {
+        "avgSeatView": "0.7%",
+        "avgShowView": "0.6",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xf23f;&#xec4b;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1530698,
+          "movieName": "人生开门红",
+          "releaseInfo": "上映55天"
+        },
+        "showCount": 307,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xf23f;&#xf16b;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1.39亿",
+        "sumSplitBoxDesc": "1.24亿"
+      },
+      {
+        "avgSeatView": "0.1%",
+        "avgShowView": "0.1",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xf16b;&#xec4b;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 345217,
+          "movieName": "非常交易",
+          "releaseInfo": "上映5天"
+        },
+        "showCount": 930,
+        "showCountRate": "0.2%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xf16b;&#xe83d;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "8.8万",
+        "sumSplitBoxDesc": "8.1万"
+      },
+      {
+        "avgSeatView": "0.7%",
+        "avgShowView": "0.7",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xf16b;&#xf05a;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1563401,
+          "movieName": "海底小纵队：海啸大危机",
+          "releaseInfo": "上映55天"
+        },
+        "showCount": 235,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xf16b;&#xe83d;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "3367.0万",
+        "sumSplitBoxDesc": "2991.6万"
+      },
+      {
+        "avgSeatView": "13.7%",
+        "avgShowView": "12.1",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xf16b;&#xe83d;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1525122,
+          "movieName": "康熙与路易十四",
+          "releaseInfo": ""
+        },
+        "showCount": 11,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xf16b;&#xe886;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "283.8万",
+        "sumSplitBoxDesc": "278.8万"
+      },
+      {
+        "avgSeatView": "6.4%",
+        "avgShowView": "5.8",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xf16b;&#xe886;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 344881,
+          "movieName": "你的名字。",
+          "releaseInfo": ""
+        },
+        "showCount": 20,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xe583;&#xf23f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "7.13亿",
+        "sumSplitBoxDesc": "6.97亿"
+      },
+      {
+        "avgSeatView": "16.6%",
+        "avgShowView": "19.4",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xe583;&#xec4b;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1435237,
+          "movieName": "伟大征程",
+          "releaseInfo": ""
+        },
+        "showCount": 7,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xe583;&#xec4b;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1040.4万",
+        "sumSplitBoxDesc": "1032.8万"
+      },
+      {
+        "avgSeatView": "6.4%",
+        "avgShowView": "8.2",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xe583;&#xf05a;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1199124,
+          "movieName": "猎狐·行动",
+          "releaseInfo": "上映82天"
+        },
+        "showCount": 15,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xe583;&#xf23f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "8803.9万",
+        "sumSplitBoxDesc": "7734.7万"
+      },
+      {
+        "avgSeatView": "35.4%",
+        "avgShowView": "20.7",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xe583;&#xf23f;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1280699,
+          "movieName": "日暮·归乡",
+          "releaseInfo": "上映46天"
+        },
+        "showCount": 7,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xe583;&#xf23f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "37.9万",
+        "sumSplitBoxDesc": "35.7万"
+      },
+      {
+        "avgSeatView": "32.7%",
+        "avgShowView": "29.5",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xe583;&#xe886;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1487870,
+          "movieName": "浴血困牛山",
+          "releaseInfo": ""
+        },
+        "showCount": 2,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xe583;&#xe886;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "107.1万",
+        "sumSplitBoxDesc": "106.7万"
+      },
+      {
+        "avgSeatView": "0.8%",
+        "avgShowView": "0.8",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xe886;&#xec4b;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1529845,
+          "movieName": "孤独摇滚(下)",
+          "releaseInfo": "上映46天"
+        },
+        "showCount": 97,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xe886;&#xf23f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "766.7万",
+        "sumSplitBoxDesc": "683.3万"
+      },
+      {
+        "avgSeatView": "15.0%",
+        "avgShowView": "19.0",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xe886;&#xf05a;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 15720,
+          "movieName": "黑炮事件",
+          "releaseInfo": "展映"
+        },
+        "showCount": 3,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xe886;&#xf23f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1.5万",
+        "sumSplitBoxDesc": "1.4万"
+      },
+      {
+        "avgSeatView": "0.7%",
+        "avgShowView": "0.6",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xe886;&#xf05a;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1489360,
+          "movieName": "和我说早安",
+          "releaseInfo": "上映3天"
+        },
+        "showCount": 158,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xe886;&#xf23f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "10.1万",
+        "sumSplitBoxDesc": "9.4万"
+      },
+      {
+        "avgSeatView": "0.4%",
+        "avgShowView": "0.4",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xed8f;&#xe132;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1529787,
+          "movieName": "熊出没·重启未来",
+          "releaseInfo": ""
+        },
+        "showCount": 117,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xed8f;&#xf23f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "8.21亿",
+        "sumSplitBoxDesc": "7.47亿"
+      },
+      {
+        "avgSeatView": "0.2%",
+        "avgShowView": "0.2",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xed8f;&#xf23f;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1514385,
+          "movieName": "最美不是下雨天",
+          "releaseInfo": "上映5天"
+        },
+        "showCount": 194,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xed8f;&#xf16b;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "3.3万",
+        "sumSplitBoxDesc": "2.9万"
+      },
+      {
+        "avgSeatView": "1.8%",
+        "avgShowView": "1.7",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xed8f;&#xf16b;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1523703,
+          "movieName": "孤独摇滚（上）",
+          "releaseInfo": "上映61天"
+        },
+        "showCount": 22,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xed8f;&#xe583;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1980.6万",
+        "sumSplitBoxDesc": "1752.6万"
+      },
+      {
+        "avgSeatView": "30.4%",
+        "avgShowView": "35.0",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xed8f;&#xf16b;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1294,
+          "movieName": "蓝白红三部曲之蓝",
+          "releaseInfo": "展映"
+        },
+        "showCount": 1,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xed8f;&#xe886;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "2.6万",
+        "sumSplitBoxDesc": "2.4万"
+      },
+      {
+        "avgSeatView": "53.9%",
+        "avgShowView": "68.0",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xed8f;&#xe583;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1521582,
+          "movieName": "我，就是风!",
+          "releaseInfo": ""
+        },
+        "showCount": 1,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xed8f;&#xe583;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1335.1万",
+        "sumSplitBoxDesc": "1329.5万"
+      },
+      {
+        "avgSeatView": "15.7%",
+        "avgShowView": "15.5",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xed8f;&#xed8f;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1445662,
+          "movieName": "堡垒",
+          "releaseInfo": ""
+        },
+        "showCount": 2,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xed8f;&#xeba2;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "604.3万",
+        "sumSplitBoxDesc": "597.9万"
+      },
+      {
+        "avgSeatView": "11.5%",
+        "avgShowView": "7.5",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xed8f;&#xeba2;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1466180,
+          "movieName": "内沙",
+          "releaseInfo": "上映43天"
+        },
+        "showCount": 4,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xec4b;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "24.7万",
+        "sumSplitBoxDesc": "23.0万"
+      },
+      {
+        "avgSeatView": "4.8%",
+        "avgShowView": "3.6",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xf05a;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1398815,
+          "movieName": "熊孩子马里",
+          "releaseInfo": "上映25天"
+        },
+        "showCount": 8,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe132;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1.3万",
+        "sumSplitBoxDesc": "1.2万"
+      },
+      {
+        "avgSeatView": "0.1%",
+        "avgShowView": "0.1",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe132;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 366839,
+          "movieName": "恋曲尘封",
+          "releaseInfo": "上映12天"
+        },
+        "showCount": 191,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe132;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "36.3万",
+        "sumSplitBoxDesc": "32.5万"
+      },
+      {
+        "avgSeatView": "3.2%",
+        "avgShowView": "2.8",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe132;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1514880,
+          "movieName": "还有明天",
+          "releaseInfo": ""
+        },
+        "showCount": 8,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xf23f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "4496.6万",
+        "sumSplitBoxDesc": "4017.1万"
+      },
+      {
+        "avgSeatView": "0.2%",
+        "avgShowView": "0.2",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xf23f;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1509394,
+          "movieName": "苍茫的天涯是我的爱",
+          "releaseInfo": "上映55天"
+        },
+        "showCount": 104,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe83d;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "8839.1万",
+        "sumSplitBoxDesc": "7910.8万"
+      },
+      {
+        "avgSeatView": "0.7%",
+        "avgShowView": "0.6",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe83d;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1562632,
+          "movieName": "大风杀",
+          "releaseInfo": "上映55天"
+        },
+        "showCount": 29,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe83d;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "5645.3万",
+        "sumSplitBoxDesc": "4948.1万"
+      },
+      {
+        "avgSeatView": "0.4%",
+        "avgShowView": "0.4",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe83d;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1524865,
+          "movieName": "开心超人之逆世营救",
+          "releaseInfo": "上映55天"
+        },
+        "showCount": 42,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe83d;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1283.7万",
+        "sumSplitBoxDesc": "1153.2万"
+      },
+      {
+        "avgSeatView": "0.8%",
+        "avgShowView": "0.6",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe83d;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1485447,
+          "movieName": "猫猫的奇幻漂流",
+          "releaseInfo": ""
+        },
+        "showCount": 25,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe83d;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "2842.0万",
+        "sumSplitBoxDesc": "2533.7万"
+      },
+      {
+        "avgSeatView": "0.4%",
+        "avgShowView": "0.4",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe83d;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1474444,
+          "movieName": "雷霆特攻队*",
+          "releaseInfo": "上映56天"
+        },
+        "showCount": 37,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe83d;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1.16亿",
+        "sumSplitBoxDesc": "1.04亿"
+      },
+      {
+        "avgSeatView": "1.6%",
+        "avgShowView": "1.4",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe83d;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1515981,
+          "movieName": "高兴神探",
+          "releaseInfo": "上映12天"
+        },
+        "showCount": 14,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe83d;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "3.1万",
+        "sumSplitBoxDesc": "2.7万"
+      },
+      {
+        "avgSeatView": "0.2%",
+        "avgShowView": "0.2",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xf16b;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1567288,
+          "movieName": "致命玩偶",
+          "releaseInfo": "上映27天"
+        },
+        "showCount": 55,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe583;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "21.2万",
+        "sumSplitBoxDesc": "18.7万"
+      },
+      {
+        "avgSeatView": "0.3%",
+        "avgShowView": "0.3",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xf16b;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1303100,
+          "movieName": "新大头儿子和小头爸爸4完美爸爸",
+          "releaseInfo": ""
+        },
+        "showCount": 49,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe583;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "9337.6万",
+        "sumSplitBoxDesc": "8606.9万"
+      },
+      {
+        "avgSeatView": "36.1%",
+        "avgShowView": "13.0",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe583;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1489368,
+          "movieName": "寻找嘎贝勒",
+          "releaseInfo": "上映36天"
+        },
+        "showCount": 1,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe583;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "4.8万",
+        "sumSplitBoxDesc": "4.6万"
+      },
+      {
+        "avgSeatView": "0.3%",
+        "avgShowView": "0.3",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe583;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1527962,
+          "movieName": "独一无二",
+          "releaseInfo": "上映39天"
+        },
+        "showCount": 39,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe583;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1698.9万",
+        "sumSplitBoxDesc": "1529.0万"
+      },
+      {
+        "avgSeatView": "0.9%",
+        "avgShowView": "1.8",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe583;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1511581,
+          "movieName": "楝树花开",
+          "releaseInfo": "上映40天"
+        },
+        "showCount": 4,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe886;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "9.0万",
+        "sumSplitBoxDesc": "8.6万"
+      },
+      {
+        "avgSeatView": "3.5%",
+        "avgShowView": "2.8",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe583;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1228,
+          "movieName": "天空之城",
+          "releaseInfo": ""
+        },
+        "showCount": 4,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe886;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1.35亿",
+        "sumSplitBoxDesc": "1.17亿"
+      },
+      {
+        "avgSeatView": "17.0%",
+        "avgShowView": "8.0",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe886;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 6823,
+          "movieName": "大话西游之月光宝盒",
+          "releaseInfo": ""
+        },
+        "showCount": 1,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe886;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1578.8万",
+        "sumSplitBoxDesc": "1519.5万"
+      },
+      {
+        "avgSeatView": "18.7%",
+        "avgShowView": "6.0",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe886;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1431865,
+          "movieName": "满江红（京剧）",
+          "releaseInfo": "上映39天"
+        },
+        "showCount": 1,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe886;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "3.2万",
+        "sumSplitBoxDesc": "3.1万"
+      },
+      {
+        "avgSeatView": "0.2%",
+        "avgShowView": "0.2",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xe886;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1519894,
+          "movieName": "新大头儿子和小头爸爸6：迷你大冒险",
+          "releaseInfo": ""
+        },
+        "showCount": 34,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xed8f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "2824.3万",
+        "sumSplitBoxDesc": "2524.1万"
+      },
+      {
+        "avgSeatView": "0.3%",
+        "avgShowView": "0.3",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xed8f;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1455551,
+          "movieName": "醉吴歌",
+          "releaseInfo": "上映6天"
+        },
+        "showCount": 15,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xed8f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "5671",
+        "sumSplitBoxDesc": "5134"
+      },
+      {
+        "avgSeatView": "1.9%",
+        "avgShowView": "3.0",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xed8f;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1515447,
+          "movieName": "寻秘自然：无形之力",
+          "releaseInfo": ""
+        },
+        "showCount": 1,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xed8f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "74.2万",
+        "sumSplitBoxDesc": "71.6万"
+      },
+      {
+        "avgSeatView": "10.6%",
+        "avgShowView": "5.0",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xed8f;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 158,
+          "movieName": "大话西游之大圣娶亲",
+          "releaseInfo": ""
+        },
+        "showCount": 1,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xed8f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1.86亿",
+        "sumSplitBoxDesc": "1.71亿"
+      },
+      {
+        "avgSeatView": "0.0%",
+        "avgShowView": "0.1",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xed8f;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1475162,
+          "movieName": "新大头儿子和小头爸爸5：我的外星朋友",
+          "releaseInfo": ""
+        },
+        "showCount": 43,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xed8f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "8279.4万",
+        "sumSplitBoxDesc": "7523.0万"
+      },
+      {
+        "avgSeatView": "1.4%",
+        "avgShowView": "1.0",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xed8f;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1434628,
+          "movieName": "我仍在此",
+          "releaseInfo": "上映40天"
+        },
+        "showCount": 4,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xed8f;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "151.7万",
+        "sumSplitBoxDesc": "137.5万"
+      },
+      {
+        "avgSeatView": "0.7%",
+        "avgShowView": "0.7",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xed8f;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1337941,
+          "movieName": "雄狮少年",
+          "releaseInfo": ""
+        },
+        "showCount": 6,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "2.49亿",
+        "sumSplitBoxDesc": "2.26亿"
+      },
+      {
+        "avgSeatView": "2.7%",
+        "avgShowView": "3.0",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1512657,
+          "movieName": "风起前的蒲公英",
+          "releaseInfo": "零点场"
+        },
+        "showCount": 1,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "25.3万",
+        "sumSplitBoxDesc": "25.0万"
+      },
+      {
+        "avgSeatView": "0.2%",
+        "avgShowView": "0.2",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1405793,
+          "movieName": "三个火枪手：米莱迪",
+          "releaseInfo": "点映"
+        },
+        "showCount": 12,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1259",
+        "sumSplitBoxDesc": "1147"
+      },
+      {
+        "avgSeatView": "0.8%",
+        "avgShowView": "1.0",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1387874,
+          "movieName": "大突围",
+          "releaseInfo": ""
+        },
+        "showCount": 2,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1309.8万",
+        "sumSplitBoxDesc": "1292.2万"
+      },
+      {
+        "avgSeatView": "0.1%",
+        "avgShowView": "0.1",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1552267,
+          "movieName": "山庄·惊魂",
+          "releaseInfo": "点映"
+        },
+        "showCount": 15,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "8.7万",
+        "sumSplitBoxDesc": "7.6万"
+      },
+      {
+        "avgSeatView": "0.0%",
+        "avgShowView": "<0.1",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1220713,
+          "movieName": "新大头儿子和小头爸爸3：俄罗斯奇遇记",
+          "releaseInfo": ""
+        },
+        "showCount": 34,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "1.58亿",
+        "sumSplitBoxDesc": "1.50亿"
+      },
+      {
+        "avgSeatView": "1.4%",
+        "avgShowView": "2.0",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 231767,
+          "movieName": "神鞭",
+          "releaseInfo": ""
+        },
+        "showCount": 1,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "308",
+        "sumSplitBoxDesc": "276"
+      },
+      {
+        "avgSeatView": "0.9%",
+        "avgShowView": "1.0",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 141,
+          "movieName": "早春二月",
+          "releaseInfo": ""
+        },
+        "showCount": 1,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "3.4万",
+        "sumSplitBoxDesc": "3.3万"
+      },
+      {
+        "avgSeatView": "1.3%",
+        "avgShowView": "1.0",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1523856,
+          "movieName": "新龙门客栈（舞台纪录电影·越剧）",
+          "releaseInfo": ""
+        },
+        "showCount": 1,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "623.5万",
+        "sumSplitBoxDesc": "563.9万"
+      },
+      {
+        "avgSeatView": "0.5%",
+        "avgShowView": "0.5",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1244,
+          "movieName": "红猪",
+          "releaseInfo": ""
+        },
+        "showCount": 2,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "2326.1万",
+        "sumSplitBoxDesc": "2030.4万"
+      },
+      {
+        "avgSeatView": "0.3%",
+        "avgShowView": "0.3",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1566999,
+          "movieName": "你好FM949",
+          "releaseInfo": "上映46天"
+        },
+        "showCount": 4,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "7.7万",
+        "sumSplitBoxDesc": "7.5万"
+      },
+      {
+        "avgSeatView": "0.9%",
+        "avgShowView": "0.5",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1496139,
+          "movieName": "椰林深处",
+          "releaseInfo": ""
+        },
+        "showCount": 2,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "31.2万",
+        "sumSplitBoxDesc": "31.1万"
+      },
+      {
+        "avgSeatView": "2.0%",
+        "avgShowView": "1.0",
+        "boxRate": "<0.1%",
+        "boxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "movieInfo": {
+          "movieId": 1464183,
+          "movieName": "乐一通大电影：地球爆炸之日",
+          "releaseInfo": "上映68天"
+        },
+        "showCount": 1,
+        "showCountRate": "<0.1%",
+        "splitBoxRate": "<0.1%",
+        "splitBoxSplitUnit": {
+          "num": "&#xeba2;.&#xeba2;&#xeba2;",
+          "unit": "万"
+        },
+        "sumBoxDesc": "169.3万",
+        "sumSplitBoxDesc": "151.8万"
+      }
+    ],
+    "nationBoxInfo": {
+      "nationBoxSplitUnit": {
+        "num": "&#xe886;&#xf16b;&#xe132;&#xeba2;.&#xeba2;",
+        "unit": "万"
+      },
+      "nationSplitBoxSplitUnit": {
+        "num": "&#xe886;&#xe886;&#xeba2;&#xf05a;.&#xed8f;",
+        "unit": "万"
+      },
+      "showCountDesc": "37.6万",
+      "title": "实时大盘",
+      "viewCountDesc": "63.3万"
+    },
+    "updateInfo": {
+      "updateGapSecond": 5,
+      "updateTimestamp": 1750756253364
+    }
+  },
+  "movieInfo": {
+    "boxTrends": [
+      {
+        "box": 90055161,
+        "boxDesc": "9005.5万",
+        "date": 20250621,
+        "releaseDay": true
+      },
+      {
+        "box": 54147511,
+        "boxDesc": "5414.7万",
+        "date": 20250622,
+        "releaseDay": false
+      },
+      {
+        "box": 23268720,
+        "boxDesc": "2326.8万",
+        "date": 20250623,
+        "releaseDay": false
+      },
+      {
+        "box": 10782060,
+        "boxDesc": "1078.2万",
+        "date": 20250624,
+        "releaseDay": false
+      }
+    ],
+    "movieInfo": {
+      "category": "剧情,犯罪",
+      "imgUrl": "https://p0.pipi.cn/mediaplus/friday_image_fe/0fa3342577e14d78b125ce4de665e7f570b4b.jpeg?imageMogr2/quality/80",
+      "movieId": 1486817,
+      "name": "酱园弄·悬案",
+      "releaseInfo": "上映4天"
+    }
+  },
+  "calendar": {
+    "selectDate": "2025-06-24",
+    "selectMaxDate": "2025-08-23",
+    "selectMinDate": "2024-06-24",
+    "today": "2025-06-24"
+  },
+  "fontStyle": "@font-face{font-family: \"mtsi-font\";src:url(\"//s3plus.meituan.net/v1/mss_73a511b8f91f43d0bdae92584ea6330b/font/2a70c44b.eot\");src:url(\"//s3plus.meituan.net/v1/mss_73a511b8f91f43d0bdae92584ea6330b/font/2a70c44b.eot?#iefix\") format(\"embedded-opentype\"),url(\"//s3plus.meituan.net/v1/mss_73a511b8f91f43d0bdae92584ea6330b/font/2a70c44b.woff\");}"
+}
