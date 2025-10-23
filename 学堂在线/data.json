@@ -1,0 +1,1407 @@
+{
+    "msg": "",
+    "data": {
+        "count": 11984,
+        "product_list": [
+            {
+                "cms_dept_id": 1,
+                "sku_class_time": [
+                    [
+                        "2025-07-24T00:00:00+0800",
+                        "2026-02-03T23:59:59+0800"
+                    ]
+                ],
+                "selling_status": 9,
+                "sign": "HUBU10011000132",
+                "live_status": {},
+                "course_id": 866756,
+                "university_id": 0,
+                "selling_type": 1,
+                "tag_titles": [
+                    "一流课程"
+                ],
+                "course_card": {},
+                "uv_dep_status": 2,
+                "halt": false,
+                "curriculum_subject_id": 0,
+                "classroom_id": [
+                    26284595
+                ],
+                "sale": true,
+                "tag_ids": [
+                    87
+                ],
+                "creator_source": 1,
+                "id": 105395,
+                "course_platform": 1,
+                "is_train_valid": 0,
+                "enroll_num_v4": 0,
+                "sell_type_name": "自主学慕课",
+                "branch": 1,
+                "lecture": [],
+                "curriculum_teachers": [],
+                "short_intro": "《运动与健康》全面地阐述体育运动与健康的关系、如何向体育运动要健康、不同运动项目的健康机制、运动损伤的预防与处理等基本内容。",
+                "classify": [
+                    21
+                ],
+                "status": 2,
+                "curriculum_type_id": 0,
+                "tags": [
+                    {
+                        "title": "一流课程",
+                        "id": 87,
+                        "icon": "https://proxt-cdn.xuetangx.com/fe-proxtassets/xuetangX/240314/ylkc.png"
+                    }
+                ],
+                "deleted": 0,
+                "org_ids": [
+                    39
+                ],
+                "classify_name": [
+                    "教育教学"
+                ],
+                "course_sign": "HUBU10011000132",
+                "combine_task": [],
+                "org": {
+                    "big_logo_name": "https://qn-c27.xuetangx.com/15676765491105.png",
+                    "big_logo": "https://qn-c27.xuetangx.com/15676765402953.png",
+                    "name": "湖北大学",
+                    "small_logo_name": "https://qn-c27.xuetangx.com/15862435172975.png",
+                    "sign": "hubei",
+                    "black_bg_logo": "https://qn-c27.xuetangx.com/15676765542094.png",
+                    "name_en": "Hubei University",
+                    "id": 39,
+                    "small_logo": "https://qn-c27.xuetangx.com/15676765441131.png"
+                },
+                "_ut": "2025-10-23T12:48:47+0800",
+                "teacher": [
+                    {
+                        "org_name": "湖北大学",
+                        "picture": "https://qn-next.xuetangx.com/15724062301688.jpg",
+                        "name": "代方梅",
+                        "intro": "代方梅，女，硕士，1994年毕业于湖北大学体育学院。湖北大学体育学院体育人文学科教授。湖北省教育学会体育专业委员会常务理事、湖北省一级社会体育指导员培训讲师团主讲教师、湖北省教育厅主管刊物《湖北学校体育》责任编辑。曾获湖北大学“优秀教师”、湖北大学“优秀共产党员”、湖北大学暑期社会实践“优秀工作者”、湖北大学“十佳优秀班主任”等荣誉称号。主要研究方向为学校体育学、社会体育学。 主讲课程：体育概论、奥林匹克文化、体育赞助导论、体育传播学、运动与健康、社会体育管理学等。其主讲的精品视频公开课《运动与健康》2014年获全国高等教育学会首批大学素质教育优秀通识教育选修课。 近年来，先后主持了湖北省科技厅软科学项目《老龄化社区养老模式研究》1项，参与国家社科基金项目4项，正在主持厅、局级项目3项；主编教材1部，参编教材 3部；先后在体育文化导刊、体育论坛、湖北体育科技等专业学术刊物发表学术论文近30余篇。 其主要代表作有《校园足球休闲化发展研究》、《快闪运动与体育运动比较研究》、《体育非公募基金会发展探析》、《用科学发展观审视学校田径运动会》、《街头文化与体育品牌塑造》、《对低碳健身的思考》等等。",
+                        "department": "体育学院",
+                        "name_en": "Fangmei Dai",
+                        "is_late": false,
+                        "id": 5655,
+                        "job_title": "教授"
+                    },
+                    {
+                        "org_name": "湖北大学",
+                        "picture": "https://qn-next.xuetangx.com/15724062311903.jpg",
+                        "name": "史文文",
+                        "intro": "史文文，男，1984年出生于江西省湖口县，2013年毕业于华中师范大学体育学院，获教育学博士学位。主要研究方向为运动心理学与体育人力资源管理，围绕研究方向已相继在在《北京体育大学学报》、《心理科学进展》、《中国体育科技》、《上海体育学院学报》等国内核心期刊发表论文数十篇，研究成果多次在全国体育科学大会、全国体育管理科学大会、全国运动心理学学术大会、中部心理学学术论坛、国际运动心理学大会等国内外学术会议上做口头报告与交流，合著学术专著1部（体育彩民购彩心理与行为特征研究）。作为项目主要成员参与国家社科基金项目2项，省部级项目3项。目前正在主持的研究项目有：湖北休闲体育发展研究中心开放基金课题（青少年学生体育博彩行为的心理机制研究）；湖北大学青年基金课题（青少年博彩成瘾的形成与发展机制）；武汉市体育委托课题（2014年对中小学生免费游泳开放活动第三方评估）等。\n主讲课程：体育心理学、体育消费行为心理学、体育市场营销案例分析、体育市场调查与分析、体育科研方法（本科）、体育运动心理学（研究生）。",
+                        "department": "体育学院",
+                        "name_en": "Wenwen Shi",
+                        "is_late": false,
+                        "id": 5656,
+                        "job_title": "副教授"
+                    },
+                    {
+                        "org_name": "湖北大学",
+                        "picture": "https://qn-next.xuetangx.com/15771663235008.png",
+                        "name": "刘勇",
+                        "intro": "刘勇，1990年研究生毕业于浙江大学（原杭州大学）体育人文社会学专业，教授，博士生（资格）导师，湖北大学体育学院院长。湖北大学琴园学者。教育部高校体育教学指导委员会委员、教育部国培计划首批体育学科组专家成员、体育经纪人国家级培训师、中国高等教育学会社会体育研究会副理事长、中国高等教育学会休闲体育研究会常务理事、中国高等教育学会体育专业委员会理事、中国体育科学学会体育产业分会学科建设委员会副主任、湖北省学位委员会哲学教育学学科组成员、湖北省高校体育教学指导委员会副主任兼秘书长、湖北省体育产业专家咨询委员会委员、湖北省社会体育指导员协会副会长、湖北省休闲体育发展研究中心主任、湖北省体育理论学会副理事长、湖北省教育学会体育专业委员会常务副理事长、武汉市全民健身专家组成员等职。主编全国通用教材3部，在重要核心期刊发表论文20余篇。近几年，先后应邀到塞尔维亚、韩国、印度尼西亚、台湾、香港、澳门和西南交通大学、河北师范大学、三峡大学等地（校）作工作交流与学术讲座。《体育经纪人国家职业标准》审定组成员。\n近年承担主要科研项目及代表性科研成果：主持国家社会科学基金项目《城市圈（群）体育资源集约配置研究》 、国家科技支撑项目子课题《青少年体质健康综合评价关键技术研究与应用》 、全国教育科学规划重点项目（教育部重点）《我国学校体育场馆服务于社会的动力机理研究》、湖北省教育科学规划项目《湖北省学校体育场馆服务于社会的动力机理研究》、湖北省精品课程《体育市场营销学》。\n主持的教研项目《体育市场营销学教材内容体系研究》获得湖北省教学成果三等奖，主编全国通用教材《体育市场营销》（高等教育出版社）、副主国家培训教材编《体育经纪人》（高等教育出版社）。",
+                        "department": "体育学院",
+                        "name_en": "",
+                        "is_late": false,
+                        "id": 6951,
+                        "job_title": ""
+                    },
+                    {
+                        "org_name": "湖北大学",
+                        "picture": "https://qn-next.xuetangx.com/15724062312257.png",
+                        "name": "王靖",
+                        "intro": "王靖，湖北大学体育学院研究生。",
+                        "department": "体育学院",
+                        "name_en": "",
+                        "is_late": false,
+                        "id": 5657,
+                        "job_title": "研究生"
+                    },
+                    {
+                        "org_name": "湖北大学",
+                        "picture": "https://qn-next.xuetangx.com/15724062302638.png",
+                        "name": "刘亚奇",
+                        "intro": "刘亚奇，湖北大学体育学院研究生。",
+                        "department": "体育学院",
+                        "name_en": "",
+                        "is_late": false,
+                        "id": 5658,
+                        "job_title": "研究生"
+                    },
+                    {
+                        "org_name": "湖北大学",
+                        "picture": "https://qn-next.xuetangx.com/15724062312395.jpg",
+                        "name": "杨双",
+                        "intro": "杨双，湖北大学体育学院研究生。",
+                        "department": "体育学院",
+                        "name_en": "",
+                        "is_late": false,
+                        "id": 5659,
+                        "job_title": "研究生"
+                    }
+                ],
+                "count": 1547099,
+                "name": "运动与健康",
+                "created": "2019-10-30T14:11:54+0800",
+                "cover": "https://qn-c27.xuetangx.com/16566446382863.png",
+                "modified": "2025-10-23T03:23:54+0800",
+                "mobile_cover": "",
+                "curriculum_tag_ids": [],
+                "term_ids": [
+                    0
+                ],
+                "ext_main_name": "运动与健康",
+                "selling_platform_id": [
+                    1,
+                    3,
+                    4,
+                    5,
+                    6
+                ],
+                "property": 0,
+                "classroom_extra_info": {
+                    "hours": 0,
+                    "credit": 0.0
+                },
+                "trailer": "01F57582066AF9089C33DC5901307461",
+                "enroll_play_num": 1547099
+            },
+            {
+                "cms_dept_id": 1,
+                "sku_class_time": [
+                    [
+                        "2025-07-24T00:00:00+0800",
+                        "2026-02-03T23:59:59+0800"
+                    ]
+                ],
+                "selling_status": 9,
+                "sign": "THU05021000376",
+                "live_status": {},
+                "course_id": 696994,
+                "university_id": 0,
+                "selling_type": 1,
+                "tag_titles": [
+                    "一流课程"
+                ],
+                "course_card": {},
+                "uv_dep_status": 2,
+                "halt": false,
+                "curriculum_subject_id": 0,
+                "classroom_id": [
+                    26283927
+                ],
+                "sale": true,
+                "tag_ids": [
+                    87
+                ],
+                "creator_source": 1,
+                "id": 3917,
+                "course_platform": 1,
+                "is_train_valid": 0,
+                "enroll_num_v4": 0,
+                "sell_type_name": "自主学慕课",
+                "branch": 1,
+                "lecture": [],
+                "curriculum_teachers": [],
+                "short_intro": "你想在生活中使用英语和来自中外的朋友们交流吗？这门课中，我们邀请了50多位美国、英国、爱尔兰、加拿大、澳大利亚、哥伦比亚的朋友聊生活常见话题，带你领略一次不一样的英语学习之旅吧。Let’s go！",
+                "classify": [
+                    19,
+                    7379
+                ],
+                "status": 2,
+                "curriculum_type_id": 0,
+                "tags": [
+                    {
+                        "title": "一流课程",
+                        "id": 87,
+                        "icon": "https://proxt-cdn.xuetangx.com/fe-proxtassets/xuetangX/240314/ylkc.png"
+                    }
+                ],
+                "deleted": 0,
+                "org_ids": [
+                    1
+                ],
+                "classify_name": [
+                    "外语",
+                    "通识课"
+                ],
+                "course_sign": "THU05021000376",
+                "combine_task": [],
+                "org": {
+                    "big_logo_name": "https://qn-c27.xuetangx.com/15676613232012.png",
+                    "big_logo": "https://qn-c27.xuetangx.com/15675957781755.png",
+                    "name": "清华大学",
+                    "small_logo_name": "https://qn-c27.xuetangx.com/15783914842512.png",
+                    "sign": "thu",
+                    "black_bg_logo": "https://qn-c27.xuetangx.com/15676613292817.png",
+                    "name_en": "Tsinghua University",
+                    "id": 1,
+                    "small_logo": "https://qn-c27.xuetangx.com/15742527811403.png"
+                },
+                "_ut": "2025-10-23T12:48:54+0800",
+                "teacher": [
+                    {
+                        "org_name": "清华大学",
+                        "picture": "https://qn-next.xuetangx.com/15579957183153.png",
+                        "name": "杨芳",
+                        "intro": "杨芳，清华大学语言教学中心副教授，学术研究领域涉及应用语言学及网络教学。 剑桥大学和贝勒大学访问学者。生活英语系列课程负责人。 目前，生活英语系列课程已经上线 学堂在线等平台，国内外选课人数已突破140万人。 《生活英语听说》和《生活英语读写》均为“国家精品在线开放课程”。《生活英语进阶》为清华大学优秀课程。\n",
+                        "department": "语言教学中心",
+                        "name_en": "Fang Yang",
+                        "is_late": false,
+                        "id": 49,
+                        "job_title": "副教授"
+                    },
+                    {
+                        "org_name": "清华大学",
+                        "picture": "https://qn-next.xuetangx.com/15579957052419.PNG",
+                        "name": "张文霞",
+                        "intro": "张文霞，清华大学外国语言文学系教授、博士生导师。自1987年工作至今，一直承担量大面广的公外本、硕、博的英语课程和英语专业硕、博研究生的课程教学。其主要研究方向为应用语言学和语言测试学，在国内外学术期刊上发表论文40余篇，出版专著2部，主编教材4部。其中包括专著《中国学生英语应试作文篇章特点及中外阅卷人员的评判研究》、教材《新时代交互英语－读写译》与《写作实践》以及论文“World Englishes: issues in and from writing assessment”等。目前，张教授担任清华大学人文学院党委副书记、外文系党总支书记、教育部高等学校大学外语教学指导委员会副主任委员、北京市大学英语研究会理事长、Assessing Writing Journal 和“中国应用语言学”等期刊编委，以及多所高校的客座教授。她讲授的《生活英语听说》已在学堂在线等平台有近50万学生注册学习。",
+                        "department": "外国语言文学系",
+                        "name_en": "Wenxia Zhang",
+                        "is_late": false,
+                        "id": 48,
+                        "job_title": "教授"
+                    }
+                ],
+                "count": 1239416,
+                "name": "生活英语听说",
+                "created": "2019-08-27T12:28:41+0800",
+                "cover": "https://qn-c27.xuetangx.com/16560649661867.png",
+                "modified": "2025-10-23T03:20:50+0800",
+                "mobile_cover": "",
+                "curriculum_tag_ids": [],
+                "term_ids": [
+                    0
+                ],
+                "ext_main_name": "生活英语听说",
+                "selling_platform_id": [
+                    1,
+                    3,
+                    4,
+                    5,
+                    6
+                ],
+                "property": 0,
+                "classroom_extra_info": {
+                    "hours": 0,
+                    "credit": 0.0
+                },
+                "trailer": "717ECFA16B93C11D9C33DC5901307461",
+                "enroll_play_num": 1239414
+            },
+            {
+                "cms_dept_id": 5,
+                "sku_class_time": [
+                    [
+                        "2025-07-24T00:00:00+0800",
+                        "2026-02-03T23:59:59+0800"
+                    ]
+                ],
+                "selling_status": 9,
+                "sign": "BNU03031000037",
+                "live_status": {},
+                "course_id": 676695,
+                "university_id": 0,
+                "selling_type": 1,
+                "tag_titles": [],
+                "course_card": {},
+                "uv_dep_status": 2,
+                "halt": false,
+                "curriculum_subject_id": 0,
+                "classroom_id": [
+                    26282921
+                ],
+                "sale": true,
+                "tag_ids": [],
+                "creator_source": 1,
+                "id": 442,
+                "course_platform": 1,
+                "is_train_valid": 0,
+                "enroll_num_v4": 0,
+                "sell_type_name": "自主学慕课",
+                "branch": 1,
+                "lecture": [],
+                "curriculum_teachers": [],
+                "short_intro": "所有研究生必须培养其科研与学术的“底线意识”，即遵守科研伦理与学术规范。本课程有助于学生规避学术风险，提高科研规范性，为严谨扎实从事科研工作打好基础。",
+                "classify": [
+                    14
+                ],
+                "status": 2,
+                "curriculum_type_id": 0,
+                "tags": [],
+                "deleted": 0,
+                "org_ids": [
+                    7
+                ],
+                "classify_name": [
+                    "法学"
+                ],
+                "course_sign": "BNU03031000037",
+                "combine_task": [],
+                "org": {
+                    "big_logo_name": "https://qn-c27.xuetangx.com/15676647371135.png",
+                    "big_logo": "https://qn-c27.xuetangx.com/15676647296030.png",
+                    "name": "北京师范大学",
+                    "small_logo_name": "https://qn-c27.xuetangx.com/15890079801798.png",
+                    "sign": "bnu",
+                    "black_bg_logo": "https://qn-c27.xuetangx.com/15676647417822.png",
+                    "name_en": "Beijing Normal University",
+                    "id": 7,
+                    "small_logo": "https://qn-c27.xuetangx.com/15676647332549.png"
+                },
+                "_ut": "2025-10-23T12:18:47+0800",
+                "teacher": [
+                    {
+                        "org_name": "中国政法大学",
+                        "picture": "https://qn1-next.xuetangonline.com/16659077382444.png",
+                        "name": "印波",
+                        "intro": "印波 ，中国政法大学刑事司法学院教授、博士生导师、英国阿伯丁大学 (University of Aberdeen) 法学博士，曾就任于教育部社科司和社科类学风建设办公室。主持的方法课程“科研伦理与学术规范”被校研究生院推荐为第一批重点支持的全校方法课；他曾获得如下奖项：通鼎青年教师奖、第十四届校青年教师基本功大赛校研究生组第二名、二等奖、最佳PPT奖、校研究生院全英文授课项目一等立项、国际交流处来华留学英语授课精品课程、优秀研究生教学成果三等奖。负责该课程的组织，讲授“科研伦理与学术规范引论”“引注规范”“学风规范”等内容。",
+                        "department": "刑事司法学院",
+                        "name_en": "",
+                        "is_late": false,
+                        "id": 32919,
+                        "job_title": "教授"
+                    }
+                ],
+                "count": 1124885,
+                "name": "科研伦理与学术规范",
+                "created": "2019-08-15T18:34:17+0800",
+                "cover": "https://qn-c27.xuetangx.com/16557838197886.jpg",
+                "modified": "2025-10-23T03:18:46+0800",
+                "mobile_cover": "",
+                "curriculum_tag_ids": [],
+                "term_ids": [
+                    0
+                ],
+                "ext_main_name": "科研伦理与学术规范",
+                "selling_platform_id": [
+                    1,
+                    3,
+                    4,
+                    5,
+                    6
+                ],
+                "property": 0,
+                "classroom_extra_info": {
+                    "hours": 0,
+                    "credit": 0.0
+                },
+                "trailer": "284887207EA8B45BFC9558351D509E7C",
+                "enroll_play_num": 1124884
+            },
+            {
+                "cms_dept_id": 1,
+                "sku_class_time": [
+                    [
+                        "2025-07-24T00:00:00+0800",
+                        "2026-02-03T23:59:59+0800"
+                    ]
+                ],
+                "selling_status": 9,
+                "sign": "zysy06011001641",
+                "live_status": {},
+                "course_id": 681671,
+                "university_id": 0,
+                "selling_type": 1,
+                "tag_titles": [],
+                "course_card": {},
+                "uv_dep_status": 2,
+                "halt": false,
+                "curriculum_subject_id": 0,
+                "classroom_id": [
+                    26283365
+                ],
+                "sale": true,
+                "tag_ids": [],
+                "creator_source": 1,
+                "id": 1934,
+                "course_platform": 1,
+                "is_train_valid": 0,
+                "enroll_num_v4": 0,
+                "sell_type_name": "自主学慕课",
+                "branch": 1,
+                "lecture": [],
+                "curriculum_teachers": [],
+                "short_intro": "习近平总书记指出，历史是最好的教科书，也是最好的营养剂、清醒剂。中国共产党近百年的风雨历程中有信仰、有意志，有传统、有警示，启示当下，烛照未来。",
+                "classify": [
+                    13
+                ],
+                "status": 2,
+                "curriculum_type_id": 0,
+                "tags": [],
+                "deleted": 0,
+                "org_ids": [
+                    224
+                ],
+                "classify_name": [
+                    "历史"
+                ],
+                "course_sign": "zysy06011001641",
+                "combine_task": [],
+                "org": {
+                    "big_logo_name": "https://qn-c27.xuetangx.com/15901280803683.png",
+                    "big_logo": "https://qn-c27.xuetangx.com/15901280743311.png",
+                    "name": "中央社会主义学院",
+                    "small_logo_name": "https://qn-c27.xuetangx.com/15901280832589.png",
+                    "sign": "zysy",
+                    "black_bg_logo": "https://qn-c27.xuetangx.com/15901280861479.png",
+                    "name_en": "The Central Institute of Socialism",
+                    "id": 224,
+                    "small_logo": "https://qn-c27.xuetangx.com/15901280771455.png"
+                },
+                "_ut": "2025-10-23T12:53:11+0800",
+                "teacher": [
+                    {
+                        "org_name": "中央社会主义学院",
+                        "picture": "https://qn-next.xuetangx.com/15664678385197.png",
+                        "name": "杜玉芳",
+                        "intro": "杜玉芳：中央社会主义学院统战理论教研部基础理论教研室主任，中央统战部干部培训中心特聘教师。主要研究领域为中共党史、统一战线基本理论以及党的民族宗教理论与政策。\n讲授《中国共产党与中华民族伟大复兴》、《中国共产党的初心与使命》、《苦难与辉煌：从一大到十九大》、《统一战线与马克思主义中国化》、《现阶段我国的民族宗教形势与政策》、《积极引导宗教与社会主义社会相适应》等十几个专题。\n在《中共党史研究》、《党的文献》、《中共中央党校学报》、《中国藏学》等报刊上发表学术论文50多篇，出版著作、教材14部，主持国家社会科学基金项目2项，参加国家级、省部级、院级各类科研项目8项，教学科研获各种奖励10余项。",
+                        "department": "统战理论教研部基础理论教研室",
+                        "name_en": "YuFang Du ",
+                        "is_late": false,
+                        "id": 2544,
+                        "job_title": "主任"
+                    }
+                ],
+                "count": 1033028,
+                "name": "中国共产党与中华民族伟大复兴",
+                "created": "2019-08-22T17:58:03+0800",
+                "cover": "https://qn-c27.xuetangx.com/9d9b8daae7d051c98a8e13426025c979",
+                "modified": "2025-10-23T03:22:14+0800",
+                "mobile_cover": "",
+                "curriculum_tag_ids": [],
+                "term_ids": [
+                    0
+                ],
+                "ext_main_name": "中国共产党与中华民族伟大复兴",
+                "selling_platform_id": [
+                    1,
+                    3,
+                    4,
+                    5,
+                    6
+                ],
+                "property": 0,
+                "classroom_extra_info": {
+                    "hours": 0,
+                    "credit": 0.0
+                },
+                "trailer": "722BA024C2CD994D9C33DC5901307461",
+                "enroll_play_num": 1033026
+            },
+            {
+                "cms_dept_id": 1,
+                "sku_class_time": [
+                    [
+                        "2025-07-24T00:00:00+0800",
+                        "2026-02-03T23:59:59+0800"
+                    ]
+                ],
+                "selling_status": 9,
+                "sign": "THU04011000365",
+                "live_status": {},
+                "course_id": 707031,
+                "university_id": 0,
+                "selling_type": 1,
+                "tag_titles": [],
+                "course_card": {},
+                "uv_dep_status": 2,
+                "halt": false,
+                "curriculum_subject_id": 0,
+                "classroom_id": [
+                    26284132
+                ],
+                "sale": true,
+                "tag_ids": [],
+                "creator_source": 1,
+                "id": 4399,
+                "course_platform": 1,
+                "is_train_valid": 0,
+                "enroll_num_v4": 0,
+                "sell_type_name": "自主学慕课",
+                "branch": 1,
+                "lecture": [],
+                "curriculum_teachers": [],
+                "short_intro": "你在为发表论文发愁吗？你了解准备一篇科研论文需要哪些步骤吗？本课程将为你讲述论文写作的原理，步骤及技巧，帮助你更有效的写作和发表学术论文。",
+                "classify": [
+                    21,
+                    7379
+                ],
+                "status": 2,
+                "curriculum_type_id": 0,
+                "tags": [],
+                "deleted": 0,
+                "org_ids": [
+                    1
+                ],
+                "classify_name": [
+                    "教育教学",
+                    "通识课"
+                ],
+                "course_sign": "THU04011000365",
+                "combine_task": [],
+                "org": {
+                    "big_logo_name": "https://qn-c27.xuetangx.com/15676613232012.png",
+                    "big_logo": "https://qn-c27.xuetangx.com/15675957781755.png",
+                    "name": "清华大学",
+                    "small_logo_name": "https://qn-c27.xuetangx.com/15783914842512.png",
+                    "sign": "thu",
+                    "black_bg_logo": "https://qn-c27.xuetangx.com/15676613292817.png",
+                    "name_en": "Tsinghua University",
+                    "id": 1,
+                    "small_logo": "https://qn-c27.xuetangx.com/15742527811403.png"
+                },
+                "_ut": "2025-10-23T12:48:16+0800",
+                "teacher": [
+                    {
+                        "org_name": "清华大学",
+                        "picture": "https://qn-next.xuetangx.com/15658627622267.jpg",
+                        "name": "高飞飞",
+                        "intro": "高飞飞，清华大学自动化系信息处理研究所副所长，研究方向为智能通信与信号处理，交叉融合人工智能、控制与无线通信领域。已发表学术论文300余篇，其中IEEE期刊论文140余篇，IEEE会议论文140余篇，被国内外学者引用8000余次，SCI他引2000余次，出版Springer专著一本，获国家发明专利授权17项。获2018年中国通信学会青年科技奖，获2017年中国通信学会自然科学二等奖（排名1），获2013年IEEE通信学会亚太地区杰出青年学者称号，获2012年SCOPUS中国青年科学之星称号，担任IEEE信号处理学会通信信号处理分会委员（SPCOM）、中国电子学会通信分会委员，中国电子学会物联网分会委员，中国通信学会青年工作委员会委员，以及IEEE Journal of Selected Topics in Signal Processing、IEEE Transactions on Cognitive Communications and Networking、IEEE Transactions on Wireless Communications、China Communications等重要国际SCI期刊编委，2014年获国家自然科学基金优秀青年基金，2019年底入选IEEE Fellow。",
+                        "department": "自动化系",
+                        "name_en": "Feifei Gao",
+                        "is_late": false,
+                        "id": 411,
+                        "job_title": "副教授"
+                    },
+                    {
+                        "org_name": "爱思唯尔",
+                        "picture": "https://qn-next.xuetangx.com/15658627652496.jpg",
+                        "name": "张靖",
+                        "intro": "张靖，爱思唯尔（Elsevier）出版人，管理着爱思唯尔工程领域15个固体力学方面的国际学术期刊。主要职责包括为期刊的运营维护和发展制定策略和目标；并和学术界紧密合作；与期刊主编，评审人，研究人员进行交流和联络。她同时还管理两个爱思唯尔学术会议，与世界上各地区及国际的工程方面，尤其力学方面的学/协会进行广泛合作交流。",
+                        "department": "",
+                        "name_en": "Jing Zhang",
+                        "is_late": false,
+                        "id": 412,
+                        "job_title": "出版人"
+                    },
+                    {
+                        "org_name": "爱思唯尔",
+                        "picture": "https://qn-next.xuetangx.com/15658627621438.jpg",
+                        "name": "邹婷婷",
+                        "intro": "邹婷婷，爱思唯尔（Elsevier）出版人，在过去的6年多主要从事国际期刊管理工作。通过与全球各高校、研究机构的作者，审稿人，主编保持紧密有效的合作，推广爱思唯尔旗下的优质期刊项目，开展与中国本土期刊合作，以及扩大亚洲编辑团队。",
+                        "department": "",
+                        "name_en": "Tingting Zou",
+                        "is_late": false,
+                        "id": 413,
+                        "job_title": "执行出版人"
+                    },
+                    {
+                        "org_name": "清华大学",
+                        "picture": "https://qn-next.xuetangx.com/15658627622458.jpg",
+                        "name": "程新兵",
+                        "intro": "程新兵，清华大学2012级博士研究生，本科毕业于天津大学化工学院。研究方向为锂硫电池中界面行为调控，目前发表一作SCI文章10篇，其中有一篇入选2014年中国百篇最具影响国际学术论文，合作SCI文章10篇，总被引次数达到282次。曾经获得第20届清华大学学术新秀，国家奖学金，清华大学一二九奖学金等。",
+                        "department": "",
+                        "name_en": "",
+                        "is_late": false,
+                        "id": 414,
+                        "job_title": ""
+                    },
+                    {
+                        "org_name": "清华大学",
+                        "picture": "https://qn-next.xuetangx.com/15658627622268.jpg",
+                        "name": "刘丹",
+                        "intro": "刘丹，清华大学2011级医学院生物学直博士生，师从祁海教授，主要致力于研究免疫细胞相互作用、黏附、迁徙、以及反应性组织结构生成的机制及其在病理免疫中的作用，发现了一种由ICOSL分子驱动的T-B细胞间正反馈调节使得机体在免疫应答中有效提高抗体亲和力的新机制，为改善抗体疫苗的研发提供了一个可操控的重要靶点。目前，刘丹已参与发表SCI文章4篇，其中一篇第一作者《Nature》，一篇第三作者《Nature》，参加过多次国际学术会议，论文摘要被收录于2014年“第九届全国免疫学学术大会”，曾获得吴瑞奖学金、清华大学特等奖学金、清华大学学术新秀提名奖、国家奖学金、优秀综合奖学金、“清华大学免疫学研究所年会”口头报告一等奖等。",
+                        "department": "",
+                        "name_en": "",
+                        "is_late": false,
+                        "id": 415,
+                        "job_title": ""
+                    },
+                    {
+                        "org_name": "清华大学",
+                        "picture": "https://qn-next.xuetangx.com/15658627622559.png",
+                        "name": "仲伟民",
+                        "intro": "仲伟民，清华大学历史系教授、博士生导师，《清华大学学报》常务副主编。1988年至2005年，在中国社会科学院工作，任《中国社会科学》与《历史研究》编审、总编室副主任、《中国社会科学文摘》常务副主编。兼任全国高等学校文科学报研究会副会长、秘书长，中国经济史学会理事。研究方向：中国社会经济史、史学理论、学术评价。专著有《茶叶与鸦片：十九世纪经济全球化中的中国》（三联书店2009年）等。2010年获新闻出版总署“全国新闻出版行业领军人才”称号。",
+                        "department": "人文学院历史系",
+                        "name_en": "Weimin Zhong",
+                        "is_late": false,
+                        "id": 416,
+                        "job_title": "教授"
+                    }
+                ],
+                "count": 942626,
+                "name": "如何写好科研论文",
+                "created": "2019-08-30T15:08:06+0800",
+                "cover": "https://qn-c27.xuetangx.com/16563996272880.png",
+                "modified": "2025-10-23T03:21:56+0800",
+                "mobile_cover": "",
+                "curriculum_tag_ids": [],
+                "term_ids": [
+                    0
+                ],
+                "ext_main_name": "如何写好科研论文",
+                "selling_platform_id": [
+                    1,
+                    3,
+                    4,
+                    5,
+                    6
+                ],
+                "property": 0,
+                "classroom_extra_info": {
+                    "hours": 0,
+                    "credit": 0.0
+                },
+                "trailer": "1013133440476D799C33DC5901307461",
+                "enroll_play_num": 942625
+            },
+            {
+                "cms_dept_id": 1,
+                "sku_class_time": [
+                    [
+                        "2025-07-24T00:00:00+0800",
+                        "2026-02-03T23:59:59+0800"
+                    ]
+                ],
+                "selling_status": 9,
+                "sign": "Wuhanty04021002450",
+                "live_status": {},
+                "course_id": 936971,
+                "university_id": 0,
+                "selling_type": 1,
+                "tag_titles": [
+                    "一流课程"
+                ],
+                "course_card": {},
+                "uv_dep_status": 2,
+                "halt": false,
+                "curriculum_subject_id": 0,
+                "classroom_id": [
+                    26284793
+                ],
+                "sale": true,
+                "tag_ids": [
+                    87
+                ],
+                "creator_source": 1,
+                "id": 131078,
+                "course_platform": 1,
+                "is_train_valid": 0,
+                "enroll_num_v4": 0,
+                "sell_type_name": "自主学慕课",
+                "branch": 1,
+                "lecture": [],
+                "curriculum_teachers": [],
+                "short_intro": "体育，快乐之源，与人人相关。本课是一门通识教育课，不拘泥于枯燥的概念、判断与推理，而是从大众兴趣爱好出发，以每讲独立的专题形式，讲授体育与社会、政治、经济、文化、生活、未来等六个方面的关系。有趣，是本课最大的特点；会讲，是七个主讲人过人的本领。爱体育，爱生活，请选《体育与社会》！",
+                "classify": [
+                    21
+                ],
+                "status": 2,
+                "curriculum_type_id": 0,
+                "tags": [
+                    {
+                        "title": "一流课程",
+                        "id": 87,
+                        "icon": "https://proxt-cdn.xuetangx.com/fe-proxtassets/xuetangX/240314/ylkc.png"
+                    }
+                ],
+                "deleted": 0,
+                "org_ids": [
+                    485
+                ],
+                "classify_name": [
+                    "教育教学"
+                ],
+                "course_sign": "Wuhanty04021002450",
+                "combine_task": [],
+                "org": {
+                    "big_logo_name": "https://qn-c27.xuetangx.com/15820064029643.png",
+                    "big_logo": "https://qn-c27.xuetangx.com/15820071512623.png",
+                    "name": "武汉体育学院",
+                    "small_logo_name": "https://qn-c27.xuetangx.com/15820065809183.png",
+                    "sign": "whsu",
+                    "black_bg_logo": "https://qn-c27.xuetangx.com/15820069752234.png",
+                    "name_en": "Wuhan Institute of Physical Education",
+                    "id": 485,
+                    "small_logo": "https://qn-c27.xuetangx.com/15820063925655.png"
+                },
+                "_ut": "2025-10-23T12:53:36+0800",
+                "teacher": [
+                    {
+                        "org_name": "武汉体育学院",
+                        "picture": "https://qn1-next.xuetangonline.com/16909554602908.jpg",
+                        "name": "张德胜",
+                        "intro": "       男，武汉体育学院新闻传播学院名誉院长、二级教授、博士生导师；国家社科基金重大项目首席专家，国家体育总局“十四五”时期体育决策咨询专家，国家级一流专业和一流课程负责人；湖北省有突出贡献中青年专家，湖北省首届“最美社科人”，首批“湖北名师工作室”主持人，省级“楚天学者”特聘教授；全国教育科学研究优秀成果奖三等奖获得者，连续两次荣获省级教学成果奖一等奖（2018,2022），连续三次荣获湖北省社会科学优秀成果奖三等奖（2018,2020,2022），专事体育全媒体传播与体育外交研究。\n       分工：主讲《绪论：我们为什么要学<体育与社会>？》《从古至今，体育都长得一个样儿吗？——体育的历史变迁》《打麻将算体育运动吗？——体育的本质特征》《“打”与“动”有区别吗？——体育的中西差异》《为什么我的眼里常含泪水？——体育与国家认同》《奥运会是谁都能办的吗？——体育与大国博弈》《非我族类，其心必异吗？——体育与归化入籍》《媒体和体育谁成全了谁？——体育与媒体促进》《看热闹与看门道有区别吗？——体育与审美体验》《你算体育人口吗？——体育与人口发展》《你连毛主席的话都不信吗？——体育与青少年“减负”》《谁不希望天天快乐？——体育与人生幸福》。",
+                        "department": "新闻传播学院",
+                        "name_en": "Zhang Desheng ",
+                        "is_late": false,
+                        "id": 7429,
+                        "job_title": "教授"
+                    },
+                    {
+                        "org_name": "武汉体育学院",
+                        "picture": "https://qn-next.xuetangx.com/15776724069679.png",
+                        "name": "李菁",
+                        "intro": "女，副教授，体育学博士在读，主要研究体育文化传播。曾荣获武汉体育学院第五届青年教师教学基本功大赛一等奖（2014），指导学生获大广赛国家三等奖（2019），指导学生获武汉体育学院优秀学士学位论文（2018，2019），指导学生获国家级大学生创新创业训练计划项目（2019），参与第七届世界军人运动会央视转播工作（2019）。分工：主讲《我们为什么要追星？——体育与粉丝文化》《为什么中国人喜欢奥数，欧美人却喜欢奥体？——体育与家庭和谐》《为何24岁的毛泽东希望青少年“野蛮”生长？——体育与健康促进》《微信运动比运动还迷人吗？——体育与社交资本》。",
+                        "department": "新闻传播学院",
+                        "name_en": "Li Jing",
+                        "is_late": false,
+                        "id": 7430,
+                        "job_title": "副教授，体育学博士在读"
+                    },
+                    {
+                        "org_name": "武汉体育学院",
+                        "picture": "https://qn-next.xuetangx.com/15776724605363.png",
+                        "name": "郝斌",
+                        "intro": "男，副教授，艺术学博士，硕士生导师，主要研究体育艺术传播。曾荣获武汉体育学院第七届青年教师教学基本功大赛一等奖（2018），指导学生李明子荣获凤凰卫视“中华小姐”环球大赛总冠军（2017），指导学生张琛荣获“第十届海峡两岸电视主持人大赛”全国总决赛金奖（2018）。分工：主讲《体育真能作为外交工具吗？——体育与对外交往》《体育与城市，究竟谁改变了谁？——体育与城市发展》《为何耐克无处不在？——体育与全球化》《梅威瑟为何一秒能赚十几万美元？——体育与营销》《东京奥运会会出现新的<手拉手>吗？——体育与音乐》《未来，电子竞技能被社会普遍接受吗？——体育与电子竞技》。",
+                        "department": "新闻传播学院",
+                        "name_en": "Hao Bin",
+                        "is_late": false,
+                        "id": 7431,
+                        "job_title": "副教授，艺术学博士，硕士生导师"
+                    },
+                    {
+                        "org_name": "武汉体育学院",
+                        "picture": "https://qn-next.xuetangx.com/15776726901867.png",
+                        "name": "王子也",
+                        "intro": "男，讲师，艺术学硕士，中国传媒大学电视学院毕业。曾任中央电视台、中国气象频道记者、制片人，湖北电视台体育生活频道主持人、解说员。主要研究体育解说评论与体育赛事报道。曾指导学生荣获央视“谁是球王”解说员大赛全国冠军（2016），乐视体育“大话足球”解说员大赛全国总冠军（2016），全国高校体育主持人解说员大赛二等奖（2018）等。参与国家社科基金课题两项，在国内外刊物发表十余篇论文，其中多篇被EI、CPCI检索。分工：主讲《玩儿体育到底烧钱还是赚钱？——体育与产业运营》《收藏球鞋的都是真球迷吗？——体育与亚文化》《“鲨鱼皮”真的不可战胜吗？——体育与高科技应用》《该让孩子上补习班还是体育课？——校园体育的发展》《“别墅靠海”还是“排队上天台”？——体育与博彩合法化》。",
+                        "department": "新闻传播学院",
+                        "name_en": "Wang Ziye",
+                        "is_late": false,
+                        "id": 7436,
+                        "job_title": "讲师，艺术硕士"
+                    },
+                    {
+                        "org_name": "武汉体育学院",
+                        "picture": "https://qn-next.xuetangx.com/15776725303252.png",
+                        "name": "辛梦霞",
+                        "intro": "女，讲师，文学博士，主要研究中国传统体育文化，指导学生湖北省优秀学士论文一篇，参与国家社科基金课题两项，出版专著两部。分工：主讲《中国没有办过世界杯吗？——体育与性别平等》《传统武术能不能“打”呢？——体育与传统文化》《体育可以改变人生吗？——体育与素质教育》《运动是一种时尚吗？——体育与时尚》",
+                        "department": "新闻传播学院",
+                        "name_en": "Xin Mengxia",
+                        "is_late": false,
+                        "id": 7432,
+                        "job_title": "讲师，文学博士"
+                    },
+                    {
+                        "org_name": "武汉体育学院",
+                        "picture": "https://qn-next.xuetangx.com/15776725864399.png",
+                        "name": "张钢花",
+                        "intro": "女，武汉体育学院新闻传播学院副院长、副教授，新闻学博士，硕士生导师，密苏里大学新闻学院访问学者。近年来，在各类学术刊物发表论文二十余篇，主持完成省部级项目四项，参与编写教材四部。分工：主讲《你的体育爱好会暴露你的身份吗？——体育与阶层身份》《兴奋剂为何屡禁不止？——体育与荣誉制度》《为何东湖绿道成了武汉新名片？——体育与居民休闲》。",
+                        "department": "新闻传播学院",
+                        "name_en": "Zhang Ganghua",
+                        "is_late": false,
+                        "id": 7434,
+                        "job_title": "副教授，新闻学博士，硕士生导师"
+                    },
+                    {
+                        "org_name": "武汉体育学院",
+                        "picture": "https://qn-next.xuetangx.com/15776726242377.png",
+                        "name": "王创业",
+                        "intro": "男，副教授，新闻学博士，“楚天学者计划”楚天学子，副教授，硕士生导师，主要政治传播、体育外交。近5年主持省部级项目2项，发表相关研究论文8篇，指导学生获得省级奖项1项。分工：主讲《体育在社会的哪个位置？——体育与社会结构》《奥运冠军就不能当搓澡工吗？——体育与社会流动》《体育说得清楚吗？——体育社会学的理论支撑》。",
+                        "department": "新闻传播学院",
+                        "name_en": "Wang Chuangye",
+                        "is_late": false,
+                        "id": 7435,
+                        "job_title": "副教授，文学博士"
+                    }
+                ],
+                "count": 802045,
+                "name": "体育与社会",
+                "created": "2019-12-20T10:22:06+0800",
+                "cover": "https://qn1-next.xuetangonline.com/FszgC1pQsT7XmPvmAtxcgdWrZTlp",
+                "modified": "2025-10-23T03:23:41+0800",
+                "mobile_cover": "",
+                "curriculum_tag_ids": [],
+                "term_ids": [
+                    0
+                ],
+                "ext_main_name": "体育与社会",
+                "selling_platform_id": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                ],
+                "property": 0,
+                "classroom_extra_info": {
+                    "hours": 0,
+                    "credit": 0.0
+                },
+                "trailer": "A747DE9BF4A140D69C33DC5901307461",
+                "enroll_play_num": 802045
+            },
+            {
+                "cms_dept_id": 1,
+                "sku_class_time": [
+                    [
+                        "2025-07-24T00:00:00+0800",
+                        "2026-02-03T23:59:59+0800"
+                    ]
+                ],
+                "selling_status": 9,
+                "sign": "NDU00001001710",
+                "live_status": {},
+                "course_id": 735364,
+                "university_id": 0,
+                "selling_type": 1,
+                "tag_titles": [],
+                "course_card": {},
+                "uv_dep_status": 2,
+                "halt": false,
+                "curriculum_subject_id": 0,
+                "classroom_id": [
+                    26284315
+                ],
+                "sale": true,
+                "tag_ids": [],
+                "creator_source": 1,
+                "id": 5031,
+                "course_platform": 1,
+                "is_train_valid": 0,
+                "enroll_num_v4": 0,
+                "sell_type_name": "自主学慕课",
+                "branch": 1,
+                "lecture": [],
+                "curriculum_teachers": [],
+                "short_intro": "本课程根据教育部、中央军委国防动员部2019年印发的《普通高等学校军事课教学大纲》制作，专题涵盖军事理论教学内容的核心部分，均由著名军事理论专家担纲主讲。",
+                "classify": [
+                    27
+                ],
+                "status": 2,
+                "curriculum_type_id": 0,
+                "tags": [],
+                "deleted": 0,
+                "org_ids": [
+                    341
+                ],
+                "classify_name": [
+                    "其他"
+                ],
+                "course_sign": "NDU00001001710",
+                "combine_task": [],
+                "org": {
+                    "big_logo_name": "https://qn-c27.xuetangx.com/15676629907747.png",
+                    "big_logo": "https://qn-c27.xuetangx.com/15676629692289.png",
+                    "name": "中国人民解放军国防大学",
+                    "small_logo_name": "",
+                    "sign": "ndu",
+                    "black_bg_logo": "https://qn-c27.xuetangx.com/15676630221024.png",
+                    "name_en": "National Defence University PLA China",
+                    "id": 341,
+                    "small_logo": "https://qn-c27.xuetangx.com/15676629772116.png"
+                },
+                "_ut": "2025-10-23T12:51:39+0800",
+                "teacher": [
+                    {
+                        "org_name": "中国人民解放军国防大学",
+                        "picture": "https://qn-next.xuetangx.com/15675968584363.jpg",
+                        "name": "徐焰",
+                        "intro": "徐焰，国防大学战略教研部教授，少将军衔，军事史专家，军事学硕士，博士研究生导师。国防大学军事历史学科带头人。中国军事科学学会历史分会副秘书长，曾任清华大学、中山大学、哈尔滨工程大学、四川大学等十几所高校国际问题研究所兼职教授。连续三次被评为国防大学杰出教授，“全军优秀教师”称号和“全军杰出科技人才奖”获得者。出版的作品有《金门之战1949-1959》《解放军为什么能赢》等二十多部。 [1]  曾赴美国斯坦福大学、日本防卫大学等讲学。",
+                        "department": "战略教研部",
+                        "name_en": "",
+                        "is_late": false,
+                        "id": 4336,
+                        "job_title": "教授"
+                    },
+                    {
+                        "org_name": "中国人民解放军国防大学",
+                        "picture": "https://qn-next.xuetangx.com/15675968577614.jpg",
+                        "name": "杜文龙",
+                        "intro": "著名军事专家、资深媒体评论员、中国军事文化研究会网络研究中心主任、军委科技委兼职委员，原军事科学院研究员，主要研究方向是武器装备和作战理论。中央电视台、中央人民广播电台、上海电视台、湖北电视台特约评论员。近年来，接受中央电视台《焦点访谈》、《今日关注》、《环球视线》、《中国舆论场》、《东方时空》、《防务新观察》、国际媒体日本NHK电视台、凤凰卫视等20多家世界新闻媒体访谈近万场次。受邀参加央视国庆阅兵、胜利日阅兵、建军90周年阅兵、航母服役、舰载机成功起降试验、朝鲜阅兵、伊朗阅兵和红场阅兵等重要活动直播报道, 2017年，与欧阳自远院士等被评为最受媒体欢迎的科学家。",
+                        "department": "",
+                        "name_en": "",
+                        "is_late": false,
+                        "id": 4337,
+                        "job_title": "主任"
+                    },
+                    {
+                        "org_name": "中国人民解放军国防大学",
+                        "picture": "https://qn-next.xuetangx.com/15675968542378.jpg",
+                        "name": "黄祖海",
+                        "intro": "国防大学教授，大校军衔，历任参谋长、教研室主任、中国驻南亚军事专家组长等职。长期从事战役作战、军事思想和国家安全等问题的教学与研究工作。主编并出版专著和教材30余部，发表学术文章百余篇，科研成果荣获国家级二等奖和全军一等奖等多项重大奖励。  \n       国家教育部国防教育师资库专家,担任北京大学、清华大学、北京师范大学、中国政法大学等高等院校，中央国家机关党校、国家行政学院、国家海关学院、国家核工业学院及省市党校的特聘和特约教授，全军“三海问题”、朝鲜半岛问题和信息化作战等重大课题攻关组成员。多次担任中央电视台的专题评论员。",
+                        "department": "",
+                        "name_en": "",
+                        "is_late": false,
+                        "id": 4338,
+                        "job_title": "教授"
+                    },
+                    {
+                        "org_name": "中国人民解放军国防大学",
+                        "picture": "https://qn-next.xuetangx.com/15675968571468.jpg",
+                        "name": "孙旭",
+                        "intro": "国防大学战役部教授，大校军衔。曾任国防大学大学生军训教研室主任、正师职、五级、四级教授。现国家国防教育师资库专家，北京大学、清华大学军等高校军事课特聘教授，2015年获北大优秀教学奖，国防大学优质大课奖。主讲课题：中国国防；孙子兵法等。出版《导弹与战争》、《跨世纪兵种》、《渡海登岛作战》、《台军研究》等军事专著。",
+                        "department": "战役系",
+                        "name_en": "",
+                        "is_late": false,
+                        "id": 4339,
+                        "job_title": "教授"
+                    },
+                    {
+                        "org_name": "中国人民解放军国防大学",
+                        "picture": "https://qn-next.xuetangx.com/15675968573352.png",
+                        "name": "孟庆全",
+                        "intro": "国防大学教授，大校军衔，北京市高校军事课指导委员会会员，北京大学特聘教授，中国浦东干部学院、中央社会主义学院、大连高级经理学院客座教授。教育部国防与国家安全教育专家团成员。驻香港澳门中联办依托北大等内地院校实施的高级公务员国情研习班指定教授。长期应邀在部队，地方政府、各省市委党校、企业集团进行“国际形势与国家安全”“周边形势与国家安全”国防建设与国家安全”等专题讲座；同时担负部分在京高校国防教育相关课题大学生军事理论课教学任务,出版《第三次中东战争研究》等教材，《飞机与战争》等专著十余部，发表《美军空袭作战研究》等文章数十篇。",
+                        "department": "",
+                        "name_en": "",
+                        "is_late": false,
+                        "id": 4340,
+                        "job_title": "教授"
+                    },
+                    {
+                        "org_name": "中国人民解放军国防大学",
+                        "picture": "https://qn-next.xuetangx.com/15675968571150.png",
+                        "name": "邵志平",
+                        "intro": "空军指挥学院教授、信息作战学科带头人、作战指挥学博士研究生导师、军队指挥学博士后科研流动站合作导师，国家国防教育师资库专家，北京市高校军事教学指导委员会委员，中国高等教育学会国防教育名师名家讲师团成员。曾任空军信息化专家咨询委员会委员、空军信息专业委员会员。发表论文70余篇，出版专著、教材20本，完成科研课题20项、参加“863”科研课题3项，获军队科技进步奖5项；曾荣立三等功4次，获全军优秀教师、军队院校育才金奖、空军优秀军事职业教育工作者等表彰和奖励。",
+                        "department": "作战指挥系",
+                        "name_en": "",
+                        "is_late": false,
+                        "id": 4341,
+                        "job_title": "教授"
+                    }
+                ],
+                "count": 756844,
+                "name": "军事理论",
+                "created": "2019-09-04T19:38:34+0800",
+                "cover": "https://qn-c27.xuetangx.com/16566558253178.png",
+                "modified": "2025-10-23T03:22:43+0800",
+                "mobile_cover": "",
+                "curriculum_tag_ids": [],
+                "term_ids": [
+                    0
+                ],
+                "ext_main_name": "军事理论",
+                "selling_platform_id": [
+                    1,
+                    3,
+                    4,
+                    5,
+                    6
+                ],
+                "property": 0,
+                "classroom_extra_info": {
+                    "hours": 0,
+                    "credit": 0.0
+                },
+                "trailer": "25B9DAC1A9EFDDEE9C33DC5901307461",
+                "enroll_play_num": 756843
+            },
+            {
+                "cms_dept_id": 1,
+                "sku_class_time": [
+                    [
+                        "2025-07-24T00:00:00+0800",
+                        "2026-02-03T23:59:59+0800"
+                    ]
+                ],
+                "selling_status": 9,
+                "sign": "NAU08091000091",
+                "live_status": {},
+                "course_id": 676664,
+                "university_id": 0,
+                "selling_type": 1,
+                "tag_titles": [
+                    "一流课程"
+                ],
+                "course_card": {},
+                "uv_dep_status": 2,
+                "halt": false,
+                "curriculum_subject_id": 0,
+                "classroom_id": [
+                    26282906
+                ],
+                "sale": true,
+                "tag_ids": [
+                    87
+                ],
+                "creator_source": 1,
+                "id": 392,
+                "course_platform": 1,
+                "is_train_valid": 0,
+                "enroll_num_v4": 0,
+                "sell_type_name": "自主学慕课",
+                "branch": 1,
+                "lecture": [],
+                "curriculum_teachers": [],
+                "short_intro": "《大国航母与舰载机》课程是国家级一流本科课程。本课程主要介绍世界航母与舰载机简史、航母编队与作战使用、航母构造与航空保障系统、航母的其他系统、航母后勤支援保障、舰载机、典型航母与舰载机等内容。内容丰富、真实，语言生动、幽默，文采飞扬，也是BOPPPS模型的经典应用。本门课程是进行本科学历教育的精品课程，也是进行国防军事教育、爱国教育的经典课程。\n本课程将带您走进大国航母与舰载机的世界，为您揭开世界各国现役航母神秘的面纱！",
+                "classify": [
+                    24
+                ],
+                "status": 2,
+                "curriculum_type_id": 0,
+                "tags": [
+                    {
+                        "title": "一流课程",
+                        "id": 87,
+                        "icon": "https://proxt-cdn.xuetangx.com/fe-proxtassets/xuetangX/240314/ylkc.png"
+                    }
+                ],
+                "deleted": 0,
+                "org_ids": [
+                    59
+                ],
+                "classify_name": [
+                    "工学"
+                ],
+                "course_sign": "nau08091000787",
+                "combine_task": [],
+                "org": {
+                    "big_logo_name": "https://qn-c27.xuetangx.com/16030690046209.png",
+                    "big_logo": "https://qn-c27.xuetangx.com/15752649272089.png",
+                    "name": "中国人民解放军海军航空大学",
+                    "small_logo_name": "https://qn-c27.xuetangx.com/16030690132052.png",
+                    "sign": "nau",
+                    "black_bg_logo": "https://qn-c27.xuetangx.com/16030693516777.png",
+                    "name_en": "Naval Aeronautical University",
+                    "id": 59,
+                    "small_logo": "https://qn-c27.xuetangx.com/15752649341943.png"
+                },
+                "_ut": "2025-10-23T12:47:27+0800",
+                "teacher": [
+                    {
+                        "org_name": "中国人民解放军海军航空大学",
+                        "picture": "https://qn-next.xuetangx.com/15658633303117.jpg",
+                        "name": "岳奎志",
+                        "intro": "岳奎志，男，1981年出生，博士，现任海军航空大学航空基础学院副教授。研究方向：舰载机工程、飞行技术、隐身与气动一体化分析。近五年以第一作者身份的主要业绩：主持国家级首批一流本科课程1项，出版专著1本，发表SCI论文8篇，授权专利3项。",
+                        "department": "航空基础学院",
+                        "name_en": "Kuizhi Yue",
+                        "is_late": false,
+                        "id": 435,
+                        "job_title": "副教授"
+                    },
+                    {
+                        "org_name": "中国人民解放军海军航空大学",
+                        "picture": "https://qn-next.xuetangx.com/15658633314788.jpg",
+                        "name": "郭卫刚",
+                        "intro": "郭卫刚，男，海军航空大学航空基础学院副教授。",
+                        "department": "航空基础学院",
+                        "name_en": "Weigang Guo",
+                        "is_late": false,
+                        "id": 436,
+                        "job_title": "副教授"
+                    },
+                    {
+                        "org_name": "中国人民解放军海军航空大学",
+                        "picture": "https://qn-next.xuetangx.com/15658633302792.jpg",
+                        "name": "程亮亮",
+                        "intro": "程亮亮，男，海军航空大学作战勤务学院，讲师。",
+                        "department": "作战勤务学院",
+                        "name_en": "Liangliang Cheng",
+                        "is_late": false,
+                        "id": 437,
+                        "job_title": "讲师"
+                    },
+                    {
+                        "org_name": "中国人民解放军海军航空大学",
+                        "picture": "https://qn-next.xuetangx.com/15715740054740.jpg",
+                        "name": "孙超",
+                        "intro": "孙超，海军航空大学职教中心参谋。",
+                        "department": "职教中心",
+                        "name_en": "",
+                        "is_late": false,
+                        "id": 5434,
+                        "job_title": "助教"
+                    },
+                    {
+                        "org_name": "中国人民解放军海军航空大学",
+                        "picture": "https://qn-next.xuetangx.com/15715740572688.JPG",
+                        "name": "丁祥",
+                        "intro": "丁祥，男，硕士，海军航空大学航空基础学院讲师。主要研究方向：飞行原理。",
+                        "department": "航空基础学院",
+                        "name_en": "",
+                        "is_late": false,
+                        "id": 5435,
+                        "job_title": "讲师"
+                    },
+                    {
+                        "org_name": "中国人民解放军海军航空大学",
+                        "picture": "https://qn-next.xuetangx.com/15715740854556.jpg",
+                        "name": "徐伟勤",
+                        "intro": "徐伟勤，海军航空大学参谋部教务处副教授。",
+                        "department": "教务处",
+                        "name_en": "",
+                        "is_late": false,
+                        "id": 5436,
+                        "job_title": "副教授"
+                    },
+                    {
+                        "org_name": "中国人民解放军海军航空大学",
+                        "picture": "https://qn-next.xuetangx.com/15715741301901.jpg",
+                        "name": "丁彪",
+                        "intro": "丁彪，男，1981年9月出生，博士，现任海军航空大学职业教育中心讲师，主要研究方向为航空动力、教学管理。",
+                        "department": "职教中心",
+                        "name_en": "",
+                        "is_late": false,
+                        "id": 5437,
+                        "job_title": "讲师"
+                    },
+                    {
+                        "org_name": "中国人民解放军海军航空大学",
+                        "picture": "https://qn-next.xuetangx.com/15715741602936.jpg",
+                        "name": "周笑宇",
+                        "intro": "周笑宇，海军航空大学航空基础学院助教。",
+                        "department": "航空基础学院",
+                        "name_en": "",
+                        "is_late": false,
+                        "id": 5438,
+                        "job_title": "助教"
+                    },
+                    {
+                        "org_name": "中国人民解放军海军航空大学",
+                        "picture": "https://qn-next.xuetangx.com/15715741862277.jpg",
+                        "name": "田伟",
+                        "intro": "田伟，海军航空大学职教中心。",
+                        "department": "职教中心",
+                        "name_en": "TianWei",
+                        "is_late": false,
+                        "id": 5439,
+                        "job_title": "讲师"
+                    },
+                    {
+                        "org_name": "中国人民解放军海军航空大学",
+                        "picture": "https://qn-next.xuetangx.com/15715742121391.jpg",
+                        "name": "赵鹏",
+                        "intro": "赵鹏，海军航空大学航空基础学院参谋。",
+                        "department": "职教中心",
+                        "name_en": "",
+                        "is_late": false,
+                        "id": 5440,
+                        "job_title": "讲师"
+                    }
+                ],
+                "count": 709707,
+                "name": "大国航母与舰载机",
+                "created": "2019-08-15T18:03:46+0800",
+                "cover": "https://qn1-next.xuetangonline.com/FgQ568e2zWH3ZYCm3ZLHMFbbzQwj",
+                "modified": "2025-10-23T03:18:41+0800",
+                "mobile_cover": "",
+                "curriculum_tag_ids": [],
+                "term_ids": [
+                    0
+                ],
+                "ext_main_name": "大国航母与舰载机",
+                "selling_platform_id": [
+                    1,
+                    3,
+                    4,
+                    5,
+                    6
+                ],
+                "property": 0,
+                "classroom_extra_info": {
+                    "hours": 0,
+                    "credit": 0.0
+                },
+                "trailer": "",
+                "enroll_play_num": 709706
+            },
+            {
+                "cms_dept_id": 5,
+                "sku_class_time": [
+                    [
+                        "2025-07-24T00:00:00+0800",
+                        "2026-02-03T23:59:59+0800"
+                    ]
+                ],
+                "selling_status": 9,
+                "sign": "NUDT12041000081",
+                "live_status": {},
+                "course_id": 680933,
+                "university_id": 0,
+                "selling_type": 1,
+                "tag_titles": [],
+                "course_card": {},
+                "uv_dep_status": 2,
+                "halt": false,
+                "curriculum_subject_id": 0,
+                "classroom_id": [
+                    26283167
+                ],
+                "sale": true,
+                "tag_ids": [],
+                "creator_source": 1,
+                "id": 1322,
+                "course_platform": 1,
+                "is_train_valid": 0,
+                "enroll_num_v4": 0,
+                "sell_type_name": "自主学慕课",
+                "branch": 1,
+                "lecture": [],
+                "curriculum_teachers": [],
+                "short_intro": "公共管理学是探讨以政府为核心的公共组织对社会公共事务的管理活动，旨在提高公共福祉及管理效率的科学。政府部门、社会组织及公共企业的管理者面对复杂多变的社会环境，面对经济的快速发展和激烈的竞争，必须熟悉现代公共管理观念，了解公共管理的基本理论和方法，清楚公共部门的运行规范及程序。",
+                "classify": [
+                    23
+                ],
+                "status": 2,
+                "curriculum_type_id": 0,
+                "tags": [],
+                "deleted": 0,
+                "org_ids": [
+                    84
+                ],
+                "classify_name": [
+                    "管理学"
+                ],
+                "course_sign": "NUDT12041000081",
+                "combine_task": [],
+                "org": {
+                    "big_logo_name": "https://qn-c27.xuetangx.com/15678584872689.png",
+                    "big_logo": "https://qn-c27.xuetangx.com/15678584742385.png",
+                    "name": "国防科技大学",
+                    "small_logo_name": "https://qn-c27.xuetangx.com/15853022031651.png",
+                    "sign": "nudt",
+                    "black_bg_logo": "https://qn-c27.xuetangx.com/15678584955602.png",
+                    "name_en": "National University of Defense Technology",
+                    "id": 84,
+                    "small_logo": "https://qn-c27.xuetangx.com/15678584822556.png"
+                },
+                "_ut": "2025-10-23T12:43:18+0800",
+                "teacher": [
+                    {
+                        "org_name": "国防科技大学",
+                        "picture": "https://qn-next.xuetangx.com/15663979452269.png",
+                        "name": "张学礼",
+                        "intro": "张学礼教授从事公共管理教学近20年，完成面向公共管理硕士研究生（MPA）的《公共管理学》课程教学2000多学时，指导公共管理研究生100余人，发表学术论文30余篇，完成公共管理研究课题多项，撰写的公共管理案例收入教育部学位与研究生教育中心案例库，被评为首届全国MPA优秀教师。本课程由张学礼教授负责主讲；田野、闫颖奇、董振宝负责案例收集及整理，试题库建设，在线回答问题的辅助工作。",
+                        "department": "系统工程学院",
+                        "name_en": "Xueli Zhang",
+                        "is_late": false,
+                        "id": 1589,
+                        "job_title": "教授"
+                    }
+                ],
+                "count": 632056,
+                "name": "公共管理学",
+                "created": "2019-08-21T22:33:59+0800",
+                "cover": "https://qn-c27.xuetangx.com/16563964032868.png",
+                "modified": "2025-10-23T03:21:03+0800",
+                "mobile_cover": "",
+                "curriculum_tag_ids": [],
+                "term_ids": [
+                    0
+                ],
+                "ext_main_name": "公共管理学",
+                "selling_platform_id": [
+                    1,
+                    3,
+                    4,
+                    5,
+                    6
+                ],
+                "property": 0,
+                "classroom_extra_info": {
+                    "hours": 0,
+                    "credit": 0.0
+                },
+                "trailer": "7538DAC59674ED579C33DC5901307461",
+                "enroll_play_num": 632054
+            },
+            {
+                "cms_dept_id": 1,
+                "sku_class_time": [
+                    [
+                        "2025-07-24T00:00:00+0800",
+                        "2026-02-03T23:59:59+0800"
+                    ]
+                ],
+                "selling_status": 9,
+                "sign": "THU07111000416",
+                "live_status": {},
+                "course_id": 676932,
+                "university_id": 0,
+                "selling_type": 1,
+                "tag_titles": [
+                    "一流课程"
+                ],
+                "course_card": {},
+                "uv_dep_status": 2,
+                "halt": false,
+                "curriculum_subject_id": 0,
+                "classroom_id": [
+                    26282944
+                ],
+                "sale": true,
+                "tag_ids": [
+                    87
+                ],
+                "creator_source": 1,
+                "id": 526,
+                "course_platform": 1,
+                "is_train_valid": 0,
+                "enroll_num_v4": 0,
+                "sell_type_name": "自主学慕课",
+                "branch": 1,
+                "lecture": [],
+                "curriculum_teachers": [],
+                "short_intro": "本课程为心理学基础导论课，以心理学的经典理论和最新实证研究为蓝本，以积极心理学的视角，介绍科学心理学的基本理论、基本方法、研究领域和研究进展。",
+                "classify": [
+                    11,
+                    7380
+                ],
+                "status": 2,
+                "curriculum_type_id": 0,
+                "tags": [
+                    {
+                        "title": "一流课程",
+                        "id": 87,
+                        "icon": "https://proxt-cdn.xuetangx.com/fe-proxtassets/xuetangX/240314/ylkc.png"
+                    }
+                ],
+                "deleted": 0,
+                "org_ids": [
+                    1
+                ],
+                "classify_name": [
+                    "理学",
+                    "专业导论课"
+                ],
+                "course_sign": "THU07111000416",
+                "combine_task": [],
+                "org": {
+                    "big_logo_name": "https://qn-c27.xuetangx.com/15676613232012.png",
+                    "big_logo": "https://qn-c27.xuetangx.com/15675957781755.png",
+                    "name": "清华大学",
+                    "small_logo_name": "https://qn-c27.xuetangx.com/15783914842512.png",
+                    "sign": "thu",
+                    "black_bg_logo": "https://qn-c27.xuetangx.com/15676613292817.png",
+                    "name_en": "Tsinghua University",
+                    "id": 1,
+                    "small_logo": "https://qn-c27.xuetangx.com/15742527811403.png"
+                },
+                "_ut": "2025-10-23T07:37:55+0800",
+                "teacher": [
+                    {
+                        "org_name": "清华大学",
+                        "picture": "https://qn-next.xuetangx.com/15945298721632.png",
+                        "name": "彭凯平",
+                        "intro": "中国积极心理学发起人。曾任清华大学社会科学学院院长，心理学系教授，博士生导师；清华大学全球产业研究院院长；清华大学幸福科技实验室（H+Lab）联合主席；国际积极心理联合会（IPPA）以及国际积极教育联盟（lPEN）中国理事，并担任中国国际积极心理学大会执行主席（2009 年至今）。",
+                        "department": "心理与认知科学系",
+                        "name_en": "Kaiping Peng",
+                        "is_late": false,
+                        "id": 402,
+                        "job_title": "教授"
+                    }
+                ],
+                "count": 617925,
+                "name": "心理学概论",
+                "created": "2019-08-16T11:49:36+0800",
+                "cover": "https://qn-c27.xuetangx.com/16576073493207.png",
+                "modified": "2025-10-23T03:18:57+0800",
+                "mobile_cover": "",
+                "curriculum_tag_ids": [],
+                "term_ids": [
+                    0
+                ],
+                "ext_main_name": "心理学概论",
+                "selling_platform_id": [
+                    1,
+                    3,
+                    4,
+                    5,
+                    6
+                ],
+                "property": 0,
+                "classroom_extra_info": {
+                    "hours": 0,
+                    "credit": 0.0
+                },
+                "trailer": "98742EFD5E62CAF59C33DC5901307461",
+                "enroll_play_num": 617925
+            }
+        ]
+    },
+    "success": true
+}
